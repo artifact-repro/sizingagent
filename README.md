@@ -125,16 +125,3 @@ All five closed-source backbones receive identical prompts and decoding paramete
 - `scipy`, `scikit-optimize`: BSD.
 - Closed-source LLM backbones (Gemini, GPT, Claude, DeepSeek) are accessed under their providers' standard commercial terms via OpenRouter.
 
-## Citation
-
-```bibtex
-@inproceedings{sizingagent2026,
-  title     = {SizingAgent: Incentivizing Physics-Grounded Reasoning in LLM-Based Analog Circuit Sizing},
-  author    = {Anonymous Authors},
-  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year      = {2026},
-  note      = {Under double-blind review.}
-}
-```
-
-Author identities will be added on de-anonymization.
