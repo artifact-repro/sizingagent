@@ -1,0 +1,10079 @@
+{
+  "SRA/current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 84.8
+  },
+  "SRA/current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 41.2
+  },
+  "SRA/current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 69.2
+  },
+  "SRA/current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 60.4
+  },
+  "SRA/current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 56.5
+  },
+  "SRA/common_source_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.1585,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 60.2
+  },
+  "SRA/common_source_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.1914,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 32.9
+  },
+  "SRA/common_source_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.0743,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 88.3
+  },
+  "SRA/common_source_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1645,
+    "sims": 31,
+    "llm_calls": 5,
+    "time_s": 163.9
+  },
+  "SRA/common_source_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.1578,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 20.4
+  },
+  "SRA/differential_pair/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 83.4
+  },
+  "SRA/differential_pair/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 88.3
+  },
+  "SRA/differential_pair/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.0878,
+    "sims": 50,
+    "llm_calls": 7,
+    "time_s": 228.5
+  },
+  "SRA/differential_pair/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 28.1
+  },
+  "SRA/differential_pair/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.0267,
+    "sims": 11,
+    "llm_calls": 6,
+    "time_s": 164.2
+  },
+  "SRA/cascode_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.1
+  },
+  "SRA/cascode_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.0
+  },
+  "SRA/cascode_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 35.9
+  },
+  "SRA/cascode_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.1
+  },
+  "SRA/cascode_current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 32.0
+  },
+  "SRA/diode_load_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.3246,
+    "sims": 50,
+    "llm_calls": 7,
+    "time_s": 261.7
+  },
+  "SRA/diode_load_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.3264,
+    "sims": 50,
+    "llm_calls": 6,
+    "time_s": 246.2
+  },
+  "SRA/diode_load_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6513,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 75.6
+  },
+  "SRA/diode_load_amp/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.3808,
+    "sims": 13,
+    "llm_calls": 7,
+    "time_s": 229.8
+  },
+  "SRA/diode_load_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.3513,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 38.1
+  },
+  "SRA/wilson_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 73.6
+  },
+  "SRA/wilson_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 74.8
+  },
+  "SRA/wilson_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 27.9
+  },
+  "SRA/wilson_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.2
+  },
+  "SRA/wilson_current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.3
+  },
+  "SRA/common_gate_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.4165,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 44.3
+  },
+  "SRA/common_gate_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.2695,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 35.9
+  },
+  "SRA/common_gate_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.2878,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 22.7
+  },
+  "SRA/common_gate_amp/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.4313,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 18.7
+  },
+  "SRA/common_gate_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.2179,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 40.2
+  },
+  "SRA/pmos_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5912,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 25.9
+  },
+  "SRA/pmos_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.6061,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.5
+  },
+  "SRA/pmos_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6207,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 57.6
+  },
+  "SRA/pmos_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 30.8
+  },
+  "SRA/pmos_current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6207,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 28.2
+  },
+  "SRA/inverter_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.8168,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 179.3
+  },
+  "SRA/inverter_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.9266,
+    "sims": 50,
+    "llm_calls": 6,
+    "time_s": 228.6
+  },
+  "SRA/inverter_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9169,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 199.9
+  },
+  "SRA/inverter_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.8637,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 201.7
+  },
+  "SRA/inverter_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.9058,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 194.2
+  },
+  "SRA/five_transistor_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.3448,
+    "sims": 14,
+    "llm_calls": 4,
+    "time_s": 145.5
+  },
+  "SRA/five_transistor_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.3376,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 131.9
+  },
+  "SRA/five_transistor_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.3413,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 118.0
+  },
+  "SRA/five_transistor_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.3403,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 125.7
+  },
+  "SRA/five_transistor_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.3473,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 126.1
+  },
+  "SRA/two_stage_miller_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 38.7
+  },
+  "SRA/two_stage_miller_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 37.6
+  },
+  "SRA/two_stage_miller_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 37.6
+  },
+  "SRA/two_stage_miller_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 37.7
+  },
+  "SRA/two_stage_miller_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 38.6
+  },
+  "SRA/telescopic_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.3282,
+    "sims": 17,
+    "llm_calls": 5,
+    "time_s": 167.3
+  },
+  "SRA/telescopic_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.369,
+    "sims": 17,
+    "llm_calls": 5,
+    "time_s": 161.7
+  },
+  "SRA/telescopic_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.369,
+    "sims": 17,
+    "llm_calls": 5,
+    "time_s": 170.3
+  },
+  "SRA/telescopic_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.2671,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 200.4
+  },
+  "SRA/telescopic_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.326,
+    "sims": 16,
+    "llm_calls": 4,
+    "time_s": 134.9
+  },
+  "SRA/pmos_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 103.6
+  },
+  "SRA/pmos_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.2043,
+    "sims": 13,
+    "llm_calls": 5,
+    "time_s": 146.1
+  },
+  "SRA/pmos_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 107.8
+  },
+  "SRA/pmos_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 112.9
+  },
+  "SRA/pmos_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 107.0
+  },
+  "SRA/source_follower/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.6
+  },
+  "SRA/source_follower/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.9
+  },
+  "SRA/source_follower/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.1113,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 35.0
+  },
+  "SRA/source_follower/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.1
+  },
+  "SRA/source_follower/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.7
+  },
+  "SRA/ring_oscillator_3stage/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.4
+  },
+  "SRA/ring_oscillator_3stage/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.8
+  },
+  "SRA/ring_oscillator_3stage/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.7
+  },
+  "SRA/ring_oscillator_3stage/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.0
+  },
+  "SRA/ring_oscillator_3stage/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.1
+  },
+  "SRA/cascode_cs_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.2584,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 28.9
+  },
+  "SRA/cascode_cs_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.3837,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 69.0
+  },
+  "SRA/cascode_cs_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.2882,
+    "sims": 6,
+    "llm_calls": 6,
+    "time_s": 144.9
+  },
+  "SRA/cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2889,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 198.5
+  },
+  "SRA/cascode_cs_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.248,
+    "sims": 3,
+    "llm_calls": 3,
+    "time_s": 91.5
+  },
+  "SRA/folded_cascode_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 122.0
+  },
+  "SRA/folded_cascode_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 116.3
+  },
+  "SRA/folded_cascode_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 115.4
+  },
+  "SRA/folded_cascode_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 109.4
+  },
+  "SRA/folded_cascode_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 112.2
+  },
+  "SRA/ldo_regulator/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.8
+  },
+  "SRA/ldo_regulator/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.7
+  },
+  "SRA/ldo_regulator/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.0
+  },
+  "SRA/ldo_regulator/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.7
+  },
+  "SRA/ldo_regulator/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 36.2
+  },
+  "SRA/three_stage_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.9212,
+    "sims": 27,
+    "llm_calls": 4,
+    "time_s": 178.2
+  },
+  "SRA/three_stage_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5282,
+    "sims": 35,
+    "llm_calls": 5,
+    "time_s": 225.6
+  },
+  "SRA/three_stage_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.8113,
+    "sims": 21,
+    "llm_calls": 4,
+    "time_s": 209.7
+  },
+  "SRA/three_stage_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5098,
+    "sims": 21,
+    "llm_calls": 4,
+    "time_s": 217.3
+  },
+  "SRA/three_stage_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6511,
+    "sims": 27,
+    "llm_calls": 8,
+    "time_s": 317.6
+  },
+  "SRA/telescopic_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 160.9
+  },
+  "SRA/telescopic_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 159.6
+  },
+  "SRA/telescopic_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 6,
+    "time_s": 217.0
+  },
+  "SRA/telescopic_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 161.7
+  },
+  "SRA/telescopic_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 164.0
+  },
+  "GA/current_mirror/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.288,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.7
+  },
+  "GA/current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5518,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.1
+  },
+  "GA/current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.4
+  },
+  "GA/current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5927,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.6
+  },
+  "GA/current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "GA/common_source_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0281,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.6
+  },
+  "GA/common_source_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.0323,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.6
+  },
+  "GA/common_source_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.7697,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.5
+  },
+  "GA/common_source_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.9046,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.4
+  },
+  "GA/common_source_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.7042,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.0
+  },
+  "GA/differential_pair/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.8877,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.3
+  },
+  "GA/differential_pair/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.8678,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "GA/differential_pair/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.6978,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.9
+  },
+  "GA/differential_pair/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.604,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.6
+  },
+  "GA/differential_pair/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.6112,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.4
+  },
+  "GA/cascode_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5003,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.0
+  },
+  "GA/cascode_current_mirror/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.4799,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.0
+  },
+  "GA/cascode_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.2
+  },
+  "GA/cascode_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.4288,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.4
+  },
+  "GA/cascode_current_mirror/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.8273,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.3
+  },
+  "GA/diode_load_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.7144,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.8
+  },
+  "GA/diode_load_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.7788,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "GA/diode_load_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6781,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.8
+  },
+  "GA/diode_load_amp/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.9204,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.9
+  },
+  "GA/diode_load_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6962,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.9
+  },
+  "GA/wilson_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.4
+  },
+  "GA/wilson_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.3
+  },
+  "GA/wilson_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.9
+  },
+  "GA/wilson_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.2
+  },
+  "GA/wilson_current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.4
+  },
+  "GA/common_gate_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0867,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.4
+  },
+  "GA/common_gate_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1586,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.0
+  },
+  "GA/common_gate_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9524,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "GA/common_gate_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0198,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.1
+  },
+  "GA/common_gate_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.9207,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.1
+  },
+  "GA/pmos_current_mirror/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.7449,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "GA/pmos_current_mirror/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.7349,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.4
+  },
+  "GA/pmos_current_mirror/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.8644,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 15.9
+  },
+  "GA/pmos_current_mirror/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1283,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.8
+  },
+  "GA/pmos_current_mirror/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.7922,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.5
+  },
+  "GA/inverter_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.8477,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.1
+  },
+  "GA/inverter_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.7
+  },
+  "GA/inverter_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.0
+  },
+  "GA/inverter_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.9137,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "GA/inverter_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.3
+  },
+  "GA/five_transistor_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2498,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 46.0
+  },
+  "GA/five_transistor_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.266,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.8
+  },
+  "GA/five_transistor_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.0349,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.4
+  },
+  "GA/five_transistor_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2569,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.9
+  },
+  "GA/five_transistor_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.0929,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.7
+  },
+  "GA/two_stage_miller_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.6013,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.7
+  },
+  "GA/two_stage_miller_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1511,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.2
+  },
+  "GA/two_stage_miller_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9326,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.8
+  },
+  "GA/two_stage_miller_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.9884,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.4
+  },
+  "GA/two_stage_miller_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.0218,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.0
+  },
+  "GA/telescopic_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9838,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 83.9
+  },
+  "GA/telescopic_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.401,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 84.4
+  },
+  "GA/telescopic_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9401,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 83.2
+  },
+  "GA/telescopic_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.8611,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 84.0
+  },
+  "GA/telescopic_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.2527,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 99.5
+  },
+  "GA/pmos_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.1119,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.7
+  },
+  "GA/pmos_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1241,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.1
+  },
+  "GA/pmos_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.0735,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.5
+  },
+  "GA/pmos_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1948,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.9
+  },
+  "GA/pmos_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.9409,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.2
+  },
+  "GA/source_follower/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.5823,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.4
+  },
+  "GA/source_follower/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.7066,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.3
+  },
+  "GA/source_follower/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.5366,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.9
+  },
+  "GA/source_follower/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.4567,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.0
+  },
+  "GA/source_follower/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.5358,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.4
+  },
+  "GA/ring_oscillator_3stage/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.7233,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 93.9
+  },
+  "GA/ring_oscillator_3stage/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.7932,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.8
+  },
+  "GA/ring_oscillator_3stage/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.8663,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 101.9
+  },
+  "GA/ring_oscillator_3stage/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0233,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 96.4
+  },
+  "GA/ring_oscillator_3stage/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.6389,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 82.7
+  },
+  "GA/cascode_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0065,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.2
+  },
+  "GA/cascode_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1033,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.9
+  },
+  "GA/cascode_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.6409,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.5
+  },
+  "GA/cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.5805,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.5
+  },
+  "GA/cascode_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.5854,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.8
+  },
+  "GA/folded_cascode_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.3595,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 62.1
+  },
+  "GA/folded_cascode_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.0973,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.3
+  },
+  "GA/folded_cascode_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.7983,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.6
+  },
+  "GA/folded_cascode_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1411,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 62.2
+  },
+  "GA/folded_cascode_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.4615,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.9
+  },
+  "GA/ldo_regulator/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.6777,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.6
+  },
+  "GA/ldo_regulator/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.9
+  },
+  "GA/ldo_regulator/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6356,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.6
+  },
+  "GA/ldo_regulator/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.5438,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.7
+  },
+  "GA/ldo_regulator/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5711,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.4
+  },
+  "GA/three_stage_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.0376,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.6
+  },
+  "GA/three_stage_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.3081,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.9
+  },
+  "GA/three_stage_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.4004,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.0
+  },
+  "GA/three_stage_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.3931,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.2
+  },
+  "GA/three_stage_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.355,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.6
+  },
+  "GA/telescopic_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.9
+  },
+  "GA/telescopic_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.5
+  },
+  "GA/telescopic_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.9
+  },
+  "GA/telescopic_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.3
+  },
+  "GA/telescopic_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1257,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.9
+  },
+  "BO/current_mirror/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9622,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.3
+  },
+  "BO/current_mirror/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.786,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.2
+  },
+  "BO/current_mirror/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.3601,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/current_mirror/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.288,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/current_mirror/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.0885,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.6
+  },
+  "BO/common_source_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.3419,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "BO/common_source_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.2203,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "BO/common_source_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.0984,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.9
+  },
+  "BO/common_source_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0897,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.0
+  },
+  "BO/common_source_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1549,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.3
+  },
+  "BO/differential_pair/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0176,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/differential_pair/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.0042,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/differential_pair/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.0641,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.0
+  },
+  "BO/differential_pair/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0546,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.9
+  },
+  "BO/differential_pair/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.0309,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.8
+  },
+  "BO/cascode_current_mirror/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9736,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.1
+  },
+  "BO/cascode_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.0
+  },
+  "BO/cascode_current_mirror/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.8471,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.8
+  },
+  "BO/cascode_current_mirror/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.5663,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.6
+  },
+  "BO/cascode_current_mirror/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1039,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.5
+  },
+  "BO/diode_load_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.3
+  },
+  "BO/diode_load_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.9199,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.9
+  },
+  "BO/diode_load_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.9158,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.4
+  },
+  "BO/diode_load_amp/run3": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.7
+  },
+  "BO/diode_load_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.9815,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/wilson_current_mirror/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.2
+  },
+  "BO/wilson_current_mirror/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.5
+  },
+  "BO/wilson_current_mirror/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.1
+  },
+  "BO/wilson_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.6
+  },
+  "BO/wilson_current_mirror/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.4
+  },
+  "BO/common_gate_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9682,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.9
+  },
+  "BO/common_gate_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.5513,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.7
+  },
+  "BO/common_gate_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.4446,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.5
+  },
+  "BO/common_gate_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2599,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.8
+  },
+  "BO/common_gate_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.2086,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/pmos_current_mirror/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.7215,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.3
+  },
+  "BO/pmos_current_mirror/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.5079,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.9
+  },
+  "BO/pmos_current_mirror/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.7485,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.4
+  },
+  "BO/pmos_current_mirror/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5331,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.5
+  },
+  "BO/pmos_current_mirror/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.6011,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.1
+  },
+  "BO/inverter_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2892,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.5
+  },
+  "BO/inverter_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.547,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "BO/inverter_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.6904,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.4
+  },
+  "BO/inverter_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.7112,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.3
+  },
+  "BO/inverter_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.5687,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.4
+  },
+  "BO/five_transistor_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2942,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.4
+  },
+  "BO/five_transistor_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.3202,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.6
+  },
+  "BO/five_transistor_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.245,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.9
+  },
+  "BO/five_transistor_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.3235,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.1
+  },
+  "BO/five_transistor_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.3273,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.3
+  },
+  "BO/two_stage_miller_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.7212,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.5
+  },
+  "BO/two_stage_miller_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1892,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 96.1
+  },
+  "BO/two_stage_miller_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9463,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 74.4
+  },
+  "BO/two_stage_miller_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.9076,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 90.1
+  },
+  "BO/two_stage_miller_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.5304,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 74.7
+  },
+  "BO/telescopic_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2072,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 88.3
+  },
+  "BO/telescopic_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.2262,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 93.9
+  },
+  "BO/telescopic_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.347,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 99.4
+  },
+  "BO/telescopic_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 95.3
+  },
+  "BO/telescopic_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.3727,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 83.4
+  },
+  "BO/pmos_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.1525,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.1
+  },
+  "BO/pmos_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1842,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.1
+  },
+  "BO/pmos_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.1761,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 46.5
+  },
+  "BO/pmos_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.201,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.7
+  },
+  "BO/pmos_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.1903,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.7
+  },
+  "BO/source_follower/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.7798,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.6
+  },
+  "BO/source_follower/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.7566,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/source_follower/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.8197,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.9
+  },
+  "BO/source_follower/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.794,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.4
+  },
+  "BO/source_follower/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.8101,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.0
+  },
+  "BO/ring_oscillator_3stage/run0": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.4
+  },
+  "BO/ring_oscillator_3stage/run1": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.7
+  },
+  "BO/ring_oscillator_3stage/run2": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.7
+  },
+  "BO/ring_oscillator_3stage/run3": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.8
+  },
+  "BO/ring_oscillator_3stage/run4": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.3
+  },
+  "BO/cascode_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.5154,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.2
+  },
+  "BO/cascode_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.7705,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.9
+  },
+  "BO/cascode_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.2836,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.8
+  },
+  "BO/cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.9111,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.7
+  },
+  "BO/cascode_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.7127,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.2
+  },
+  "BO/folded_cascode_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.7304,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.7
+  },
+  "BO/folded_cascode_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1042,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 71.7
+  },
+  "BO/folded_cascode_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.648,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.1
+  },
+  "BO/folded_cascode_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.4362,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 63.9
+  },
+  "BO/folded_cascode_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1122,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.0
+  },
+  "BO/ldo_regulator/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.5
+  },
+  "BO/ldo_regulator/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.7
+  },
+  "BO/ldo_regulator/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.5
+  },
+  "BO/ldo_regulator/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.1
+  },
+  "BO/ldo_regulator/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.2
+  },
+  "BO/three_stage_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9136,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 63.7
+  },
+  "BO/three_stage_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.3457,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 93.9
+  },
+  "BO/three_stage_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.3001,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.3
+  },
+  "BO/three_stage_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.3192,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.1
+  },
+  "BO/three_stage_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.2208,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.3
+  },
+  "BO/telescopic_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9236,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.3
+  },
+  "BO/telescopic_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.1762,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.8
+  },
+  "BO/telescopic_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.8099,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.7
+  },
+  "BO/telescopic_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.6599,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.5
+  },
+  "BO/telescopic_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.9844,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.3
+  },
+  "SRA/current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 83.7
+  },
+  "SRA/current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 22.4
+  },
+  "SRA/current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 76.4
+  },
+  "SRA/current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 69.3
+  },
+  "SRA/current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 66.2
+  },
+  "SRA/current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 74.4
+  },
+  "SRA/current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 80.0
+  },
+  "SRA/current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 71.0
+  },
+  "SRA/current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 64.9
+  },
+  "SRA/current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.6869,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 22.1
+  },
+  "SRA/common_source_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1645,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 88.6
+  },
+  "SRA/common_source_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.1433,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 20.3
+  },
+  "SRA/common_source_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.159,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 22.9
+  },
+  "SRA/common_source_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.0603,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 91.0
+  },
+  "SRA/common_source_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.2322,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 28.3
+  },
+  "SRA/common_source_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.1645,
+    "sims": 5,
+    "llm_calls": 5,
+    "time_s": 137.9
+  },
+  "SRA/common_source_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.0805,
+    "sims": 9,
+    "llm_calls": 4,
+    "time_s": 82.6
+  },
+  "SRA/common_source_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2637,
+    "sims": 19,
+    "llm_calls": 5,
+    "time_s": 130.1
+  },
+  "SRA/common_source_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.2013,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 19.0
+  },
+  "SRA/common_source_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.2347,
+    "sims": 24,
+    "llm_calls": 4,
+    "time_s": 101.3
+  },
+  "SRA/differential_pair/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0849,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 221.4
+  },
+  "SRA/differential_pair/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.0261,
+    "sims": 11,
+    "llm_calls": 6,
+    "time_s": 170.8
+  },
+  "SRA/differential_pair/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 108.7
+  },
+  "SRA/differential_pair/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 47.8
+  },
+  "SRA/differential_pair/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.0252,
+    "sims": 10,
+    "llm_calls": 5,
+    "time_s": 160.7
+  },
+  "SRA/differential_pair/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.0319,
+    "sims": 12,
+    "llm_calls": 7,
+    "time_s": 202.3
+  },
+  "SRA/differential_pair/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.0356,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 71.4
+  },
+  "SRA/differential_pair/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.0315,
+    "sims": 10,
+    "llm_calls": 11,
+    "time_s": 325.4
+  },
+  "SRA/differential_pair/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.0799,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 141.5
+  },
+  "SRA/differential_pair/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.0303,
+    "sims": 11,
+    "llm_calls": 6,
+    "time_s": 146.2
+  },
+  "SRA/cascode_current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.9
+  },
+  "SRA/cascode_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.6
+  },
+  "SRA/cascode_current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 30.2
+  },
+  "SRA/cascode_current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.7
+  },
+  "SRA/cascode_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.9
+  },
+  "SRA/cascode_current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 56.8
+  },
+  "SRA/cascode_current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.2
+  },
+  "SRA/cascode_current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.2
+  },
+  "SRA/cascode_current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.2
+  },
+  "SRA/cascode_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.2965,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.5
+  },
+  "SRA/diode_load_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.5784,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 187.4
+  },
+  "SRA/diode_load_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.634,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 41.0
+  },
+  "SRA/diode_load_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7027,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 27.8
+  },
+  "SRA/diode_load_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5208,
+    "sims": 12,
+    "llm_calls": 6,
+    "time_s": 216.3
+  },
+  "SRA/diode_load_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.7027,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 67.4
+  },
+  "SRA/diode_load_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.328,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 187.9
+  },
+  "SRA/diode_load_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.6808,
+    "sims": 19,
+    "llm_calls": 4,
+    "time_s": 148.0
+  },
+  "SRA/diode_load_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2927,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 138.0
+  },
+  "SRA/diode_load_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.5004,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 126.0
+  },
+  "SRA/diode_load_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.5945,
+    "sims": 29,
+    "llm_calls": 7,
+    "time_s": 269.8
+  },
+  "SRA/wilson_current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.1
+  },
+  "SRA/wilson_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.0
+  },
+  "SRA/wilson_current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 42.0
+  },
+  "SRA/wilson_current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 36.8
+  },
+  "SRA/wilson_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.9
+  },
+  "SRA/wilson_current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.8
+  },
+  "SRA/wilson_current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.2
+  },
+  "SRA/wilson_current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 42.7
+  },
+  "SRA/wilson_current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.2
+  },
+  "SRA/wilson_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 46.7
+  },
+  "SRA/common_gate_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.194,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 22.5
+  },
+  "SRA/common_gate_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.1944,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 16.3
+  },
+  "SRA/common_gate_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.3079,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 29.3
+  },
+  "SRA/common_gate_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.3598,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 27.6
+  },
+  "SRA/common_gate_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.3075,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 19.1
+  },
+  "SRA/common_gate_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.4303,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 24.9
+  },
+  "SRA/common_gate_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.1961,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 25.9
+  },
+  "SRA/common_gate_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2412,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 26.1
+  },
+  "SRA/common_gate_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.2129,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 17.6
+  },
+  "SRA/common_gate_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.4412,
+    "sims": 3,
+    "llm_calls": 3,
+    "time_s": 86.7
+  },
+  "SRA/pmos_current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 30.4
+  },
+  "SRA/pmos_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 55.0
+  },
+  "SRA/pmos_current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 57.1
+  },
+  "SRA/pmos_current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.6098,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 23.0
+  },
+  "SRA/pmos_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.6631,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 24.6
+  },
+  "SRA/pmos_current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 33.4
+  },
+  "SRA/pmos_current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 34.3
+  },
+  "SRA/pmos_current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 28.2
+  },
+  "SRA/pmos_current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 32.1
+  },
+  "SRA/pmos_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 35.6
+  },
+  "SRA/inverter_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.6655,
+    "sims": 16,
+    "llm_calls": 6,
+    "time_s": 216.7
+  },
+  "SRA/inverter_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.0029,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 187.6
+  },
+  "SRA/inverter_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.651,
+    "sims": 31,
+    "llm_calls": 5,
+    "time_s": 182.8
+  },
+  "SRA/inverter_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5545,
+    "sims": 11,
+    "llm_calls": 5,
+    "time_s": 197.5
+  },
+  "SRA/inverter_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.9527,
+    "sims": 50,
+    "llm_calls": 6,
+    "time_s": 255.0
+  },
+  "SRA/inverter_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9368,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 214.3
+  },
+  "SRA/inverter_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.7124,
+    "sims": 10,
+    "llm_calls": 5,
+    "time_s": 168.3
+  },
+  "SRA/inverter_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0022,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 257.1
+  },
+  "SRA/inverter_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.9797,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 245.2
+  },
+  "SRA/inverter_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.5044,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 30.4
+  },
+  "SRA/five_transistor_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.3407,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 124.6
+  },
+  "SRA/five_transistor_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.3237,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 117.7
+  },
+  "SRA/five_transistor_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.2044,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 142.7
+  },
+  "SRA/five_transistor_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.3209,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 136.8
+  },
+  "SRA/five_transistor_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.2044,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 145.7
+  },
+  "SRA/five_transistor_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.2044,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 138.5
+  },
+  "SRA/five_transistor_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.3511,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 72.2
+  },
+  "SRA/five_transistor_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2013,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 149.9
+  },
+  "SRA/five_transistor_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.3237,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 36.1
+  },
+  "SRA/five_transistor_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.3558,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 138.0
+  },
+  "SRA/two_stage_miller_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 3,
+    "llm_calls": 2,
+    "time_s": 115.5
+  },
+  "SRA/two_stage_miller_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 38.9
+  },
+  "SRA/two_stage_miller_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 38.5
+  },
+  "SRA/two_stage_miller_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 36.4
+  },
+  "SRA/two_stage_miller_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 39.4
+  },
+  "SRA/two_stage_miller_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 37.0
+  },
+  "SRA/two_stage_miller_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 37.1
+  },
+  "SRA/two_stage_miller_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 39.2
+  },
+  "SRA/two_stage_miller_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 39.1
+  },
+  "SRA/two_stage_miller_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.5209,
+    "sims": 2,
+    "llm_calls": 1,
+    "time_s": 36.7
+  },
+  "SRA/telescopic_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.3124,
+    "sims": 17,
+    "llm_calls": 5,
+    "time_s": 176.8
+  },
+  "SRA/telescopic_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.2665,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 200.4
+  },
+  "SRA/telescopic_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.2748,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 197.9
+  },
+  "SRA/telescopic_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.326,
+    "sims": 16,
+    "llm_calls": 4,
+    "time_s": 143.2
+  },
+  "SRA/telescopic_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.2671,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 184.9
+  },
+  "SRA/telescopic_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.2748,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 195.8
+  },
+  "SRA/telescopic_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.2748,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 189.2
+  },
+  "SRA/telescopic_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2671,
+    "sims": 18,
+    "llm_calls": 6,
+    "time_s": 186.4
+  },
+  "SRA/telescopic_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.3165,
+    "sims": 17,
+    "llm_calls": 5,
+    "time_s": 171.1
+  },
+  "SRA/telescopic_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.3434,
+    "sims": 16,
+    "llm_calls": 4,
+    "time_s": 138.1
+  },
+  "SRA/pmos_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.1784,
+    "sims": 5,
+    "llm_calls": 4,
+    "time_s": 115.9
+  },
+  "SRA/pmos_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 119.0
+  },
+  "SRA/pmos_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 118.5
+  },
+  "SRA/pmos_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 97.4
+  },
+  "SRA/pmos_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 119.8
+  },
+  "SRA/pmos_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 116.3
+  },
+  "SRA/pmos_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.1893,
+    "sims": 5,
+    "llm_calls": 5,
+    "time_s": 158.9
+  },
+  "SRA/pmos_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 107.5
+  },
+  "SRA/pmos_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 115.9
+  },
+  "SRA/pmos_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.1638,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 121.5
+  },
+  "SRA/source_follower/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.2479,
+    "sims": 3,
+    "llm_calls": 4,
+    "time_s": 147.7
+  },
+  "SRA/source_follower/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.5
+  },
+  "SRA/source_follower/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.1739,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.1
+  },
+  "SRA/source_follower/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.4
+  },
+  "SRA/source_follower/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 43.4
+  },
+  "SRA/source_follower/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.1664,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 44.5
+  },
+  "SRA/source_follower/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.2238,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.5
+  },
+  "SRA/source_follower/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.1509,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.1
+  },
+  "SRA/source_follower/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.2894,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 132.7
+  },
+  "SRA/source_follower/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.2786,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 128.1
+  },
+  "SRA/ring_oscillator_3stage/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.8
+  },
+  "SRA/ring_oscillator_3stage/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 42.2
+  },
+  "SRA/ring_oscillator_3stage/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.4
+  },
+  "SRA/ring_oscillator_3stage/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.2
+  },
+  "SRA/ring_oscillator_3stage/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 37.4
+  },
+  "SRA/ring_oscillator_3stage/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.3
+  },
+  "SRA/ring_oscillator_3stage/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 36.8
+  },
+  "SRA/ring_oscillator_3stage/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.5
+  },
+  "SRA/ring_oscillator_3stage/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.9
+  },
+  "SRA/ring_oscillator_3stage/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.5294,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.3
+  },
+  "SRA/cascode_cs_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.3714,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 127.8
+  },
+  "SRA/cascode_cs_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.3055,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 32.3
+  },
+  "SRA/cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.347,
+    "sims": 9,
+    "llm_calls": 6,
+    "time_s": 183.1
+  },
+  "SRA/cascode_cs_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.2755,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 133.6
+  },
+  "SRA/cascode_cs_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.249,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 60.7
+  },
+  "SRA/cascode_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.25,
+    "sims": 36,
+    "llm_calls": 4,
+    "time_s": 153.7
+  },
+  "SRA/cascode_cs_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.2606,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 62.7
+  },
+  "SRA/cascode_cs_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.3866,
+    "sims": 3,
+    "llm_calls": 3,
+    "time_s": 104.7
+  },
+  "SRA/cascode_cs_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.3807,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 63.2
+  },
+  "SRA/cascode_cs_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.4327,
+    "sims": 10,
+    "llm_calls": 4,
+    "time_s": 144.1
+  },
+  "SRA/folded_cascode_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 122.9
+  },
+  "SRA/folded_cascode_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 123.5
+  },
+  "SRA/folded_cascode_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 121.4
+  },
+  "SRA/folded_cascode_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 118.0
+  },
+  "SRA/folded_cascode_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 123.0
+  },
+  "SRA/folded_cascode_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 121.7
+  },
+  "SRA/folded_cascode_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 119.6
+  },
+  "SRA/folded_cascode_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 119.5
+  },
+  "SRA/folded_cascode_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 121.8
+  },
+  "SRA/folded_cascode_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.2081,
+    "sims": 4,
+    "llm_calls": 3,
+    "time_s": 124.2
+  },
+  "SRA/ldo_regulator/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 78.1
+  },
+  "SRA/ldo_regulator/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 42.1
+  },
+  "SRA/ldo_regulator/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 44.5
+  },
+  "SRA/ldo_regulator/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 42.3
+  },
+  "SRA/ldo_regulator/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.8
+  },
+  "SRA/ldo_regulator/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 38.7
+  },
+  "SRA/ldo_regulator/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.1
+  },
+  "SRA/ldo_regulator/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 41.7
+  },
+  "SRA/ldo_regulator/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 39.3
+  },
+  "SRA/ldo_regulator/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.699,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 40.7
+  },
+  "SRA/three_stage_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.497,
+    "sims": 24,
+    "llm_calls": 6,
+    "time_s": 286.2
+  },
+  "SRA/three_stage_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.2075,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 282.7
+  },
+  "SRA/three_stage_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 24,
+    "llm_calls": 4,
+    "time_s": 247.7
+  },
+  "SRA/three_stage_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.7777,
+    "sims": 25,
+    "llm_calls": 4,
+    "time_s": 195.5
+  },
+  "SRA/three_stage_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.9989,
+    "sims": 28,
+    "llm_calls": 4,
+    "time_s": 202.1
+  },
+  "SRA/three_stage_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 29,
+    "llm_calls": 7,
+    "time_s": 282.1
+  },
+  "SRA/three_stage_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.7611,
+    "sims": 21,
+    "llm_calls": 4,
+    "time_s": 172.7
+  },
+  "SRA/three_stage_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.6894,
+    "sims": 21,
+    "llm_calls": 4,
+    "time_s": 202.0
+  },
+  "SRA/three_stage_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.8109,
+    "sims": 27,
+    "llm_calls": 6,
+    "time_s": 281.4
+  },
+  "SRA/three_stage_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.9347,
+    "sims": 23,
+    "llm_calls": 5,
+    "time_s": 265.2
+  },
+  "SRA/telescopic_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 190.3
+  },
+  "SRA/telescopic_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 188.9
+  },
+  "SRA/telescopic_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.7309,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 181.3
+  },
+  "SRA/telescopic_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 6,
+    "time_s": 248.2
+  },
+  "SRA/telescopic_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 198.1
+  },
+  "SRA/telescopic_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 202.9
+  },
+  "SRA/telescopic_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 219.6
+  },
+  "SRA/telescopic_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 199.4
+  },
+  "SRA/telescopic_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 5,
+    "time_s": 253.3
+  },
+  "SRA/telescopic_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 4,
+    "time_s": 242.0
+  },
+  "GA/current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 94.6
+  },
+  "GA/current_mirror/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.9953,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.3
+  },
+  "GA/current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.6243,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.9
+  },
+  "GA/current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.5701,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.0
+  },
+  "GA/current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 75.9
+  },
+  "GA/current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.665,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 66.5
+  },
+  "GA/current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.4242,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.9
+  },
+  "GA/current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.5254,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.0
+  },
+  "GA/current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.8821,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.3
+  },
+  "GA/current_mirror/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.4921,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.0
+  },
+  "GA/common_source_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.7032,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 88.0
+  },
+  "GA/common_source_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.8917,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 86.0
+  },
+  "GA/common_source_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.9056,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 111.8
+  },
+  "GA/common_source_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.7496,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 92.1
+  },
+  "GA/common_source_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.6858,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 86.1
+  },
+  "GA/common_source_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.8944,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 119.2
+  },
+  "GA/common_source_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.8652,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 85.9
+  },
+  "GA/common_source_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.7389,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 85.8
+  },
+  "GA/common_source_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.6975,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 70.6
+  },
+  "GA/common_source_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.8285,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.3
+  },
+  "GA/differential_pair/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.6158,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.7
+  },
+  "GA/differential_pair/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.7274,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.9
+  },
+  "GA/differential_pair/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.7874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.9
+  },
+  "GA/differential_pair/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.7781,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.0
+  },
+  "GA/differential_pair/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.677,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.9
+  },
+  "GA/differential_pair/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.789,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.7
+  },
+  "GA/differential_pair/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9626,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.4
+  },
+  "GA/differential_pair/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.7891,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 73.0
+  },
+  "GA/differential_pair/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.8159,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.6
+  },
+  "GA/differential_pair/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.6394,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.8
+  },
+  "GA/cascode_current_mirror/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.5316,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.8
+  },
+  "GA/cascode_current_mirror/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.2383,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.6
+  },
+  "GA/cascode_current_mirror/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.7416,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 66.8
+  },
+  "GA/cascode_current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.4086,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.9
+  },
+  "GA/cascode_current_mirror/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.5983,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.9
+  },
+  "GA/cascode_current_mirror/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.8516,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.4
+  },
+  "GA/cascode_current_mirror/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.7253,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 66.4
+  },
+  "GA/cascode_current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.6835,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 75.0
+  },
+  "GA/cascode_current_mirror/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.982,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 59.2
+  },
+  "GA/cascode_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.3162,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.9
+  },
+  "GA/diode_load_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.7024,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 91.7
+  },
+  "GA/diode_load_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.8976,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.9
+  },
+  "GA/diode_load_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7441,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 79.1
+  },
+  "GA/diode_load_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.6573,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 78.1
+  },
+  "GA/diode_load_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.6179,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 81.0
+  },
+  "GA/diode_load_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6011,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 77.8
+  },
+  "GA/diode_load_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.9193,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 84.5
+  },
+  "GA/diode_load_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.8993,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 75.3
+  },
+  "GA/diode_load_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 73.8
+  },
+  "GA/diode_load_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7844,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 72.6
+  },
+  "GA/wilson_current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.7
+  },
+  "GA/wilson_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.7
+  },
+  "GA/wilson_current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.7
+  },
+  "GA/wilson_current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.1
+  },
+  "GA/wilson_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.0
+  },
+  "GA/wilson_current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.6
+  },
+  "GA/wilson_current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.5
+  },
+  "GA/wilson_current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.2
+  },
+  "GA/wilson_current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 72.5
+  },
+  "GA/wilson_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.3
+  },
+  "GA/common_gate_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.8488,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 59.1
+  },
+  "GA/common_gate_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1857,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.6
+  },
+  "GA/common_gate_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2603,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 63.4
+  },
+  "GA/common_gate_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.1009,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 73.9
+  },
+  "GA/common_gate_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.7636,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 77.9
+  },
+  "GA/common_gate_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9495,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 82.8
+  },
+  "GA/common_gate_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9298,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 77.1
+  },
+  "GA/common_gate_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.12,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 72.6
+  },
+  "GA/common_gate_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.8897,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 76.1
+  },
+  "GA/common_gate_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.9562,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 72.7
+  },
+  "GA/pmos_current_mirror/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.9274,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.7
+  },
+  "GA/pmos_current_mirror/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.5605,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.4
+  },
+  "GA/pmos_current_mirror/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.5407,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.1
+  },
+  "GA/pmos_current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.2399,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.2
+  },
+  "GA/pmos_current_mirror/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.5719,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.0
+  },
+  "GA/pmos_current_mirror/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.8153,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.0
+  },
+  "GA/pmos_current_mirror/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1961,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.8
+  },
+  "GA/pmos_current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.254,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.3
+  },
+  "GA/pmos_current_mirror/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4448,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.6
+  },
+  "GA/pmos_current_mirror/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.7583,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "GA/inverter_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.0
+  },
+  "GA/inverter_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1584,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.9
+  },
+  "GA/inverter_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.1684,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.3
+  },
+  "GA/inverter_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.0
+  },
+  "GA/inverter_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.6
+  },
+  "GA/inverter_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.0
+  },
+  "GA/inverter_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.142,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.5
+  },
+  "GA/inverter_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0597,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.3
+  },
+  "GA/inverter_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.0
+  },
+  "GA/inverter_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "GA/five_transistor_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1253,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.2
+  },
+  "GA/five_transistor_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1848,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 75.6
+  },
+  "GA/five_transistor_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2296,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.6
+  },
+  "GA/five_transistor_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.2287,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.7
+  },
+  "GA/five_transistor_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.2535,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.5
+  },
+  "GA/five_transistor_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.2783,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 54.6
+  },
+  "GA/five_transistor_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1878,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.1
+  },
+  "GA/five_transistor_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2989,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 94.2
+  },
+  "GA/five_transistor_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.3296,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 63.9
+  },
+  "GA/five_transistor_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.2881,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.6
+  },
+  "GA/two_stage_miller_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.4733,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.3
+  },
+  "GA/two_stage_miller_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1027,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 46.2
+  },
+  "GA/two_stage_miller_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.1039,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.3
+  },
+  "GA/two_stage_miller_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3998,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.2
+  },
+  "GA/two_stage_miller_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.593,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.7
+  },
+  "GA/two_stage_miller_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1905,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.6
+  },
+  "GA/two_stage_miller_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.2437,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.4
+  },
+  "GA/two_stage_miller_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1833,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 88.6
+  },
+  "GA/two_stage_miller_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.8077,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.8
+  },
+  "GA/two_stage_miller_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.426,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.2
+  },
+  "GA/telescopic_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.972,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 54.4
+  },
+  "GA/telescopic_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.3306,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.0
+  },
+  "GA/telescopic_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.0364,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.7
+  },
+  "GA/telescopic_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.0226,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.4
+  },
+  "GA/telescopic_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.0526,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.6
+  },
+  "GA/telescopic_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.3726,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.4
+  },
+  "GA/telescopic_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.032,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.9
+  },
+  "GA/telescopic_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2818,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 51.0
+  },
+  "GA/telescopic_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.0556,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.6
+  },
+  "GA/telescopic_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1312,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.2
+  },
+  "GA/pmos_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0548,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.3
+  },
+  "GA/pmos_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.9928,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "GA/pmos_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.1699,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "GA/pmos_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.0515,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "GA/pmos_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.0095,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.4
+  },
+  "GA/pmos_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.8
+  },
+  "GA/pmos_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.0973,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.5
+  },
+  "GA/pmos_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1892,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "GA/pmos_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.1588,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "GA/pmos_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1962,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.7
+  },
+  "GA/source_follower/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.5387,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.7
+  },
+  "GA/source_follower/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.6493,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.3
+  },
+  "GA/source_follower/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.4575,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "GA/source_follower/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.5735,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "GA/source_follower/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.6402,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.9
+  },
+  "GA/source_follower/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.5493,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.3
+  },
+  "GA/source_follower/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.4777,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.5
+  },
+  "GA/source_follower/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.5618,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "GA/source_follower/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.7173,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.6
+  },
+  "GA/source_follower/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.5329,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "GA/ring_oscillator_3stage/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.818,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 58.6
+  },
+  "GA/ring_oscillator_3stage/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.6903,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.7
+  },
+  "GA/ring_oscillator_3stage/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.6917,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.1
+  },
+  "GA/ring_oscillator_3stage/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.8151,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.8
+  },
+  "GA/ring_oscillator_3stage/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.7867,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.1
+  },
+  "GA/ring_oscillator_3stage/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.73,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.0
+  },
+  "GA/ring_oscillator_3stage/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.588,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.0
+  },
+  "GA/ring_oscillator_3stage/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.7543,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 58.7
+  },
+  "GA/ring_oscillator_3stage/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.7943,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.6
+  },
+  "GA/ring_oscillator_3stage/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.7228,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.2
+  },
+  "GA/cascode_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0491,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.3
+  },
+  "GA/cascode_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1692,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.3
+  },
+  "GA/cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.6783,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.6
+  },
+  "GA/cascode_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.8571,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.3
+  },
+  "GA/cascode_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.6867,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.3
+  },
+  "GA/cascode_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.7345,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.1
+  },
+  "GA/cascode_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.5261,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.0
+  },
+  "GA/cascode_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.712,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.6
+  },
+  "GA/cascode_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.0124,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.3
+  },
+  "GA/cascode_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.8073,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.7
+  },
+  "GA/folded_cascode_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2908,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.4
+  },
+  "GA/folded_cascode_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1938,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.9
+  },
+  "GA/folded_cascode_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2182,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.3
+  },
+  "GA/folded_cascode_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.8146,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.5
+  },
+  "GA/folded_cascode_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.257,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.4
+  },
+  "GA/folded_cascode_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1248,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.9
+  },
+  "GA/folded_cascode_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.3008,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.6
+  },
+  "GA/folded_cascode_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1323,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.9
+  },
+  "GA/folded_cascode_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4901,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.9
+  },
+  "GA/folded_cascode_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1177,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.1
+  },
+  "GA/ldo_regulator/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.5988,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.1
+  },
+  "GA/ldo_regulator/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.7791,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.5
+  },
+  "GA/ldo_regulator/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2918,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.4
+  },
+  "GA/ldo_regulator/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.4
+  },
+  "GA/ldo_regulator/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.8341,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.5
+  },
+  "GA/ldo_regulator/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.9
+  },
+  "GA/ldo_regulator/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.2541,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.3
+  },
+  "GA/ldo_regulator/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.8077,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.5
+  },
+  "GA/ldo_regulator/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4656,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.4
+  },
+  "GA/ldo_regulator/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.5
+  },
+  "GA/three_stage_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.4251,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.7
+  },
+  "GA/three_stage_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0988,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.8
+  },
+  "GA/three_stage_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.2347,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.2
+  },
+  "GA/three_stage_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.0376,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.5
+  },
+  "GA/three_stage_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.1
+  },
+  "GA/three_stage_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.3217,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.7
+  },
+  "GA/three_stage_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.1049,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.1
+  },
+  "GA/three_stage_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.4565,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.5
+  },
+  "GA/three_stage_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "GA/three_stage_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.0343,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.0
+  },
+  "GA/telescopic_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.7
+  },
+  "GA/telescopic_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.4
+  },
+  "GA/telescopic_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "GA/telescopic_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.5067,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.8
+  },
+  "GA/telescopic_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.7
+  },
+  "GA/telescopic_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9586,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.7
+  },
+  "GA/telescopic_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.3
+  },
+  "GA/telescopic_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.7
+  },
+  "GA/telescopic_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.6
+  },
+  "GA/telescopic_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.7
+  },
+  "BO/current_mirror/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.099,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.5
+  },
+  "BO/current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.9574,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7603,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.5
+  },
+  "BO/current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.9153,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.4
+  },
+  "BO/current_mirror/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.9495,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.7
+  },
+  "BO/current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5395,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.6
+  },
+  "BO/current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.9574,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.3
+  },
+  "BO/current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1717,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.4
+  },
+  "BO/current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.9574,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.9
+  },
+  "BO/current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7603,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.1
+  },
+  "BO/common_source_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0546,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "BO/common_source_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1656,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.2
+  },
+  "BO/common_source_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.0211,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.1
+  },
+  "BO/common_source_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.2253,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.5
+  },
+  "BO/common_source_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.0156,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.6
+  },
+  "BO/common_source_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1997,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.4
+  },
+  "BO/common_source_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.862,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.9
+  },
+  "BO/common_source_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0245,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "BO/common_source_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.9444,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.9
+  },
+  "BO/common_source_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.8654,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/differential_pair/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0232,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.4
+  },
+  "BO/differential_pair/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.0803,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.6
+  },
+  "BO/differential_pair/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.9785,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.5
+  },
+  "BO/differential_pair/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.0584,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.9
+  },
+  "BO/differential_pair/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.9936,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/differential_pair/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.0421,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.4
+  },
+  "BO/differential_pair/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9677,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.6
+  },
+  "BO/differential_pair/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0544,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.1
+  },
+  "BO/differential_pair/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.0575,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.7
+  },
+  "BO/differential_pair/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.0456,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.9
+  },
+  "BO/cascode_current_mirror/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.7458,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.9
+  },
+  "BO/cascode_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.2837,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.8
+  },
+  "BO/cascode_current_mirror/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.6703,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.4
+  },
+  "BO/cascode_current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.624,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.9
+  },
+  "BO/cascode_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.4
+  },
+  "BO/cascode_current_mirror/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.6608,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.5
+  },
+  "BO/cascode_current_mirror/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9016,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.8
+  },
+  "BO/cascode_current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.8044,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.1
+  },
+  "BO/cascode_current_mirror/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.8622,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.8
+  },
+  "BO/cascode_current_mirror/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.7751,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.2
+  },
+  "BO/diode_load_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.3
+  },
+  "BO/diode_load_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.8814,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.2
+  },
+  "BO/diode_load_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.9454,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.2
+  },
+  "BO/diode_load_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.2
+  },
+  "BO/diode_load_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.952,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.6
+  },
+  "BO/diode_load_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.1
+  },
+  "BO/diode_load_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.8026,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.1
+  },
+  "BO/diode_load_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.7
+  },
+  "BO/diode_load_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.8998,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.9
+  },
+  "BO/diode_load_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.6
+  },
+  "BO/wilson_current_mirror/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "BO/wilson_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.0
+  },
+  "BO/wilson_current_mirror/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.2
+  },
+  "BO/wilson_current_mirror/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.7
+  },
+  "BO/wilson_current_mirror/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.2
+  },
+  "BO/wilson_current_mirror/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.9
+  },
+  "BO/wilson_current_mirror/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.3
+  },
+  "BO/wilson_current_mirror/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "BO/wilson_current_mirror/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.3
+  },
+  "BO/wilson_current_mirror/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7472,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 15.6
+  },
+  "BO/common_gate_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1176,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.5
+  },
+  "BO/common_gate_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.3278,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/common_gate_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.6698,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.3
+  },
+  "BO/common_gate_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.3796,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.7
+  },
+  "BO/common_gate_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.4149,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.4
+  },
+  "BO/common_gate_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.515,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.7
+  },
+  "BO/common_gate_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.356,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.3
+  },
+  "BO/common_gate_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2874,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.4
+  },
+  "BO/common_gate_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.1583,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.9
+  },
+  "BO/common_gate_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.4984,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.5
+  },
+  "BO/pmos_current_mirror/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.5605,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.5
+  },
+  "BO/pmos_current_mirror/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.6279,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.3
+  },
+  "BO/pmos_current_mirror/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.8929,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 18.2
+  },
+  "BO/pmos_current_mirror/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.9844,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.0
+  },
+  "BO/pmos_current_mirror/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.7517,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "BO/pmos_current_mirror/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9253,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 14.9
+  },
+  "BO/pmos_current_mirror/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.0153,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.6
+  },
+  "BO/pmos_current_mirror/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1955,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.1
+  },
+  "BO/pmos_current_mirror/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.7784,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 17.7
+  },
+  "BO/pmos_current_mirror/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1805,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 16.3
+  },
+  "BO/inverter_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.9717,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.7
+  },
+  "BO/inverter_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.8522,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.5
+  },
+  "BO/inverter_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2481,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "BO/inverter_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.8979,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.6
+  },
+  "BO/inverter_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5794,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.7
+  },
+  "BO/inverter_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9148,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.1
+  },
+  "BO/inverter_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.4476,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/inverter_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.5396,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.8
+  },
+  "BO/inverter_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.6079,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.9
+  },
+  "BO/inverter_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.8759,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.6
+  },
+  "BO/five_transistor_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2724,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.4
+  },
+  "BO/five_transistor_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.3065,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.5
+  },
+  "BO/five_transistor_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.3079,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.2
+  },
+  "BO/five_transistor_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3096,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "BO/five_transistor_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.315,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.1
+  },
+  "BO/five_transistor_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.2774,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.8
+  },
+  "BO/five_transistor_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.3089,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.4
+  },
+  "BO/five_transistor_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2894,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.5
+  },
+  "BO/five_transistor_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.3108,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.5
+  },
+  "BO/five_transistor_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.328,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.2
+  },
+  "BO/two_stage_miller_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.001,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.2
+  },
+  "BO/two_stage_miller_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1744,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.0
+  },
+  "BO/two_stage_miller_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.3032,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.0
+  },
+  "BO/two_stage_miller_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.689,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 94.1
+  },
+  "BO/two_stage_miller_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.5987,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 88.3
+  },
+  "BO/two_stage_miller_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.7818,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.7
+  },
+  "BO/two_stage_miller_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1078,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.0
+  },
+  "BO/two_stage_miller_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.1183,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.1
+  },
+  "BO/two_stage_miller_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.1786,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.6
+  },
+  "BO/two_stage_miller_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.2055,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 59.3
+  },
+  "BO/telescopic_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.4485,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.9
+  },
+  "BO/telescopic_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.4363,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.9
+  },
+  "BO/telescopic_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2771,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.8
+  },
+  "BO/telescopic_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3896,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.3
+  },
+  "BO/telescopic_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.4603,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.6
+  },
+  "BO/telescopic_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.2469,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.6
+  },
+  "BO/telescopic_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.4105,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.5
+  },
+  "BO/telescopic_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.4395,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.8
+  },
+  "BO/telescopic_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.3564,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.3
+  },
+  "BO/telescopic_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.2433,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.7
+  },
+  "BO/pmos_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2303,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.1
+  },
+  "BO/pmos_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1771,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.4
+  },
+  "BO/pmos_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2181,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.4
+  },
+  "BO/pmos_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.2051,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.0
+  },
+  "BO/pmos_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.2235,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.4
+  },
+  "BO/pmos_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.174,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.5
+  },
+  "BO/pmos_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1475,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/pmos_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2115,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.7
+  },
+  "BO/pmos_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.2165,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/pmos_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.2352,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.4
+  },
+  "BO/source_follower/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.7348,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.1
+  },
+  "BO/source_follower/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.8522,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "BO/source_follower/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.8573,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.0
+  },
+  "BO/source_follower/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.8408,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.2
+  },
+  "BO/source_follower/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.7672,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.7
+  },
+  "BO/source_follower/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.7433,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.7
+  },
+  "BO/source_follower/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.7825,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.1
+  },
+  "BO/source_follower/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.7099,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/source_follower/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.7934,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.2
+  },
+  "BO/source_follower/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.8763,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.9
+  },
+  "BO/ring_oscillator_3stage/run5": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.5
+  },
+  "BO/ring_oscillator_3stage/run6": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.8
+  },
+  "BO/ring_oscillator_3stage/run7": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.2
+  },
+  "BO/ring_oscillator_3stage/run8": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.6
+  },
+  "BO/ring_oscillator_3stage/run9": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.8
+  },
+  "BO/ring_oscillator_3stage/run10": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.3
+  },
+  "BO/ring_oscillator_3stage/run11": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.1
+  },
+  "BO/ring_oscillator_3stage/run12": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "BO/ring_oscillator_3stage/run13": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.2
+  },
+  "BO/ring_oscillator_3stage/run14": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.8
+  },
+  "BO/cascode_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.7668,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.7
+  },
+  "BO/cascode_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.288,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.3
+  },
+  "BO/cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.0563,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "BO/cascode_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.0148,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.1
+  },
+  "BO/cascode_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.2744,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "BO/cascode_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.915,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.1
+  },
+  "BO/cascode_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.3481,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.7
+  },
+  "BO/cascode_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2094,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/cascode_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.063,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.2
+  },
+  "BO/cascode_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.5878,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.9
+  },
+  "BO/folded_cascode_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.022,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.5
+  },
+  "BO/folded_cascode_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.1396,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.2
+  },
+  "BO/folded_cascode_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2798,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.0
+  },
+  "BO/folded_cascode_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.8053,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.4
+  },
+  "BO/folded_cascode_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.1414,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.7
+  },
+  "BO/folded_cascode_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.4248,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "BO/folded_cascode_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.7085,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.4
+  },
+  "BO/folded_cascode_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.3468,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.4
+  },
+  "BO/folded_cascode_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.1098,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.2
+  },
+  "BO/folded_cascode_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.34,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.6
+  },
+  "BO/ldo_regulator/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.7
+  },
+  "BO/ldo_regulator/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.7
+  },
+  "BO/ldo_regulator/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.5
+  },
+  "BO/ldo_regulator/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.5
+  },
+  "BO/ldo_regulator/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.0
+  },
+  "BO/ldo_regulator/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.7
+  },
+  "BO/ldo_regulator/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.6
+  },
+  "BO/ldo_regulator/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.5
+  },
+  "BO/ldo_regulator/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.1
+  },
+  "BO/ldo_regulator/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.8612,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.4
+  },
+  "BO/three_stage_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.6484,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.1
+  },
+  "BO/three_stage_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.4556,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.7
+  },
+  "BO/three_stage_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.2252,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.3
+  },
+  "BO/three_stage_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3235,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 54.7
+  },
+  "BO/three_stage_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.3029,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.5
+  },
+  "BO/three_stage_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.2287,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.6
+  },
+  "BO/three_stage_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.4421,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.3
+  },
+  "BO/three_stage_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.224,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.1
+  },
+  "BO/three_stage_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.5318,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 59.6
+  },
+  "BO/three_stage_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.7374,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.5
+  },
+  "BO/telescopic_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.4
+  },
+  "BO/telescopic_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.7073,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.9
+  },
+  "BO/telescopic_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.749,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.7
+  },
+  "BO/telescopic_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.6583,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.2
+  },
+  "BO/telescopic_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.8858,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.9
+  },
+  "BO/telescopic_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.9501,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.8
+  },
+  "BO/telescopic_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.2386,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.2
+  },
+  "BO/telescopic_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.6031,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/telescopic_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.4711,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.8
+  },
+  "BO/telescopic_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1191,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.4
+  },
+  "SRA/active_load_cs_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5246,
+    "sims": 28,
+    "llm_calls": 18,
+    "time_s": 115.5
+  },
+  "SRA/active_load_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.5452,
+    "sims": 50,
+    "llm_calls": 20,
+    "time_s": 160.1
+  },
+  "SRA/active_load_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.3028,
+    "sims": 50,
+    "llm_calls": 16,
+    "time_s": 136.4
+  },
+  "SRA/active_load_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.3614,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 115.1
+  },
+  "SRA/active_load_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.4564,
+    "sims": 50,
+    "llm_calls": 12,
+    "time_s": 115.5
+  },
+  "SRA/active_load_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.8056,
+    "sims": 50,
+    "llm_calls": 12,
+    "time_s": 121.8
+  },
+  "SRA/active_load_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.5272,
+    "sims": 50,
+    "llm_calls": 17,
+    "time_s": 143.7
+  },
+  "SRA/active_load_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.3031,
+    "sims": 50,
+    "llm_calls": 13,
+    "time_s": 78.3
+  },
+  "SRA/active_load_cs_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.6309,
+    "sims": 30,
+    "llm_calls": 11,
+    "time_s": 92.0
+  },
+  "SRA/active_load_cs_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5865,
+    "sims": 19,
+    "llm_calls": 14,
+    "time_s": 121.1
+  },
+  "SRA/active_load_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1808,
+    "sims": 50,
+    "llm_calls": 14,
+    "time_s": 128.2
+  },
+  "SRA/active_load_cs_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.3822,
+    "sims": 32,
+    "llm_calls": 10,
+    "time_s": 90.0
+  },
+  "SRA/active_load_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.5487,
+    "sims": 50,
+    "llm_calls": 15,
+    "time_s": 165.2
+  },
+  "SRA/active_load_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4359,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 137.0
+  },
+  "SRA/active_load_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.3195,
+    "sims": 50,
+    "llm_calls": 20,
+    "time_s": 169.9
+  },
+  "SRA/source_degen_cs_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.539,
+    "sims": 8,
+    "llm_calls": 3,
+    "time_s": 49.0
+  },
+  "SRA/source_degen_cs_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.555,
+    "sims": 9,
+    "llm_calls": 4,
+    "time_s": 49.1
+  },
+  "SRA/source_degen_cs_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.537,
+    "sims": 3,
+    "llm_calls": 3,
+    "time_s": 34.5
+  },
+  "SRA/source_degen_cs_amp/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.56,
+    "sims": 9,
+    "llm_calls": 4,
+    "time_s": 48.2
+  },
+  "SRA/source_degen_cs_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5314,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 24.4
+  },
+  "SRA/source_degen_cs_amp/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.552,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 68.8
+  },
+  "SRA/source_degen_cs_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.5953,
+    "sims": 8,
+    "llm_calls": 3,
+    "time_s": 47.7
+  },
+  "SRA/source_degen_cs_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5667,
+    "sims": 9,
+    "llm_calls": 4,
+    "time_s": 37.3
+  },
+  "SRA/source_degen_cs_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5388,
+    "sims": 1,
+    "llm_calls": 1,
+    "time_s": 31.8
+  },
+  "SRA/source_degen_cs_amp/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5499,
+    "sims": 14,
+    "llm_calls": 4,
+    "time_s": 40.9
+  },
+  "SRA/source_degen_cs_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5589,
+    "sims": 5,
+    "llm_calls": 5,
+    "time_s": 42.4
+  },
+  "SRA/source_degen_cs_amp/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.5366,
+    "sims": 9,
+    "llm_calls": 4,
+    "time_s": 61.0
+  },
+  "SRA/source_degen_cs_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.5314,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 23.6
+  },
+  "SRA/source_degen_cs_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.4811,
+    "sims": 4,
+    "llm_calls": 4,
+    "time_s": 52.9
+  },
+  "SRA/source_degen_cs_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.5314,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 13.7
+  },
+  "SRA/symmetric_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.5086,
+    "sims": 21,
+    "llm_calls": 14,
+    "time_s": 109.7
+  },
+  "SRA/symmetric_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.6483,
+    "sims": 19,
+    "llm_calls": 13,
+    "time_s": 104.7
+  },
+  "SRA/symmetric_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.4962,
+    "sims": 22,
+    "llm_calls": 13,
+    "time_s": 102.6
+  },
+  "SRA/symmetric_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1425,
+    "sims": 50,
+    "llm_calls": 22,
+    "time_s": 157.8
+  },
+  "SRA/symmetric_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.6023,
+    "sims": 45,
+    "llm_calls": 25,
+    "time_s": 186.1
+  },
+  "SRA/symmetric_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1533,
+    "sims": 50,
+    "llm_calls": 28,
+    "time_s": 237.7
+  },
+  "SRA/symmetric_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.683,
+    "sims": 45,
+    "llm_calls": 9,
+    "time_s": 147.1
+  },
+  "SRA/symmetric_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.6769,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 125.5
+  },
+  "SRA/symmetric_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.6841,
+    "sims": 23,
+    "llm_calls": 11,
+    "time_s": 121.1
+  },
+  "SRA/symmetric_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5242,
+    "sims": 33,
+    "llm_calls": 10,
+    "time_s": 114.1
+  },
+  "SRA/symmetric_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6768,
+    "sims": 42,
+    "llm_calls": 11,
+    "time_s": 152.6
+  },
+  "SRA/symmetric_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.3249,
+    "sims": 50,
+    "llm_calls": 12,
+    "time_s": 118.8
+  },
+  "SRA/symmetric_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.5115,
+    "sims": 8,
+    "llm_calls": 8,
+    "time_s": 117.6
+  },
+  "SRA/symmetric_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.4538,
+    "sims": 21,
+    "llm_calls": 12,
+    "time_s": 126.6
+  },
+  "SRA/symmetric_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.65,
+    "sims": 19,
+    "llm_calls": 15,
+    "time_s": 132.1
+  },
+  "SRA/pmos_cascode_amp/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.4808,
+    "sims": 49,
+    "llm_calls": 10,
+    "time_s": 115.3
+  },
+  "SRA/pmos_cascode_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.2963,
+    "sims": 50,
+    "llm_calls": 7,
+    "time_s": 81.7
+  },
+  "SRA/pmos_cascode_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.2904,
+    "sims": 50,
+    "llm_calls": 9,
+    "time_s": 124.2
+  },
+  "SRA/pmos_cascode_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.6713,
+    "sims": 50,
+    "llm_calls": 7,
+    "time_s": 104.7
+  },
+  "SRA/pmos_cascode_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.103,
+    "sims": 50,
+    "llm_calls": 13,
+    "time_s": 95.2
+  },
+  "SRA/pmos_cascode_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.3091,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 97.0
+  },
+  "SRA/pmos_cascode_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.9412,
+    "sims": 50,
+    "llm_calls": 15,
+    "time_s": 130.5
+  },
+  "SRA/pmos_cascode_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2797,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 98.4
+  },
+  "SRA/pmos_cascode_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.2403,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 130.6
+  },
+  "SRA/pmos_cascode_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.9129,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 112.0
+  },
+  "SRA/pmos_cascode_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.2326,
+    "sims": 50,
+    "llm_calls": 7,
+    "time_s": 128.4
+  },
+  "SRA/pmos_cascode_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1136,
+    "sims": 50,
+    "llm_calls": 14,
+    "time_s": 136.8
+  },
+  "SRA/pmos_cascode_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.9094,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 92.4
+  },
+  "SRA/pmos_cascode_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.343,
+    "sims": 17,
+    "llm_calls": 11,
+    "time_s": 94.0
+  },
+  "SRA/pmos_cascode_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.6065,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 96.3
+  },
+  "SRA/gain_boosted_cascode/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9747,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 84.6
+  },
+  "SRA/gain_boosted_cascode/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.4002,
+    "sims": 50,
+    "llm_calls": 16,
+    "time_s": 105.4
+  },
+  "SRA/gain_boosted_cascode/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 9,
+    "time_s": 78.8
+  },
+  "SRA/gain_boosted_cascode/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.864,
+    "sims": 50,
+    "llm_calls": 20,
+    "time_s": 115.9
+  },
+  "SRA/gain_boosted_cascode/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.085,
+    "sims": 50,
+    "llm_calls": 15,
+    "time_s": 102.2
+  },
+  "SRA/gain_boosted_cascode/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.3813,
+    "sims": 50,
+    "llm_calls": 13,
+    "time_s": 92.9
+  },
+  "SRA/gain_boosted_cascode/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.2312,
+    "sims": 50,
+    "llm_calls": 12,
+    "time_s": 88.7
+  },
+  "SRA/gain_boosted_cascode/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.5509,
+    "sims": 50,
+    "llm_calls": 18,
+    "time_s": 126.1
+  },
+  "SRA/gain_boosted_cascode/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.1477,
+    "sims": 50,
+    "llm_calls": 14,
+    "time_s": 120.0
+  },
+  "SRA/gain_boosted_cascode/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5409,
+    "sims": 23,
+    "llm_calls": 8,
+    "time_s": 71.6
+  },
+  "SRA/gain_boosted_cascode/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.524,
+    "sims": 50,
+    "llm_calls": 17,
+    "time_s": 120.1
+  },
+  "SRA/gain_boosted_cascode/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 76.9
+  },
+  "SRA/gain_boosted_cascode/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 9,
+    "time_s": 75.8
+  },
+  "SRA/gain_boosted_cascode/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4072,
+    "sims": 50,
+    "llm_calls": 22,
+    "time_s": 142.3
+  },
+  "SRA/gain_boosted_cascode/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 15,
+    "time_s": 96.9
+  },
+  "GA/active_load_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.9
+  },
+  "GA/active_load_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.5134,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.5
+  },
+  "GA/active_load_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.2
+  },
+  "GA/active_load_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2592,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.0
+  },
+  "GA/active_load_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.3
+  },
+  "GA/active_load_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1805,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.8
+  },
+  "GA/active_load_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.2
+  },
+  "GA/active_load_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.2
+  },
+  "GA/active_load_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.7272,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.4
+  },
+  "GA/active_load_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.5
+  },
+  "GA/active_load_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.5
+  },
+  "GA/active_load_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.3
+  },
+  "GA/active_load_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0932,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.9
+  },
+  "GA/active_load_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.2306,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.7
+  },
+  "GA/active_load_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.5904,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 41.8
+  },
+  "GA/source_degen_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.6194,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.5
+  },
+  "GA/source_degen_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.5283,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.8
+  },
+  "GA/source_degen_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.6638,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.8
+  },
+  "GA/source_degen_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.5928,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.8
+  },
+  "GA/source_degen_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.6369,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.9
+  },
+  "GA/source_degen_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.5775,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.1
+  },
+  "GA/source_degen_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.577,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.0
+  },
+  "GA/source_degen_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.4316,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.9
+  },
+  "GA/source_degen_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.4429,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.9
+  },
+  "GA/source_degen_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.4695,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 42.6
+  },
+  "GA/source_degen_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.6033,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.5
+  },
+  "GA/source_degen_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.5994,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.0
+  },
+  "GA/source_degen_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.498,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.7
+  },
+  "GA/source_degen_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.5844,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.2
+  },
+  "GA/source_degen_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.7141,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.3
+  },
+  "GA/symmetric_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2456,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.4
+  },
+  "GA/symmetric_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.681,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.6
+  },
+  "GA/symmetric_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.6638,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.9
+  },
+  "GA/symmetric_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.6602,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.9
+  },
+  "GA/symmetric_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5619,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.6
+  },
+  "GA/symmetric_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.523,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.0
+  },
+  "GA/symmetric_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.5274,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.3
+  },
+  "GA/symmetric_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.6459,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.9
+  },
+  "GA/symmetric_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3094,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 54.4
+  },
+  "GA/symmetric_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.4853,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.2
+  },
+  "GA/symmetric_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6802,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.5
+  },
+  "GA/symmetric_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.6463,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 46.2
+  },
+  "GA/symmetric_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.3369,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.6
+  },
+  "GA/symmetric_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.6879,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.8
+  },
+  "GA/symmetric_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.6255,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.2
+  },
+  "GA/pmos_cascode_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.2
+  },
+  "GA/pmos_cascode_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.3
+  },
+  "GA/pmos_cascode_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.0989,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.2
+  },
+  "GA/pmos_cascode_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.1092,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.2
+  },
+  "GA/pmos_cascode_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.0
+  },
+  "GA/pmos_cascode_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.3
+  },
+  "GA/pmos_cascode_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "GA/pmos_cascode_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.3439,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.7
+  },
+  "GA/pmos_cascode_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 26.7
+  },
+  "GA/pmos_cascode_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.3
+  },
+  "GA/pmos_cascode_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.1193,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.1
+  },
+  "GA/pmos_cascode_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.6264,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.0
+  },
+  "GA/pmos_cascode_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.4034,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.6
+  },
+  "GA/pmos_cascode_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.1386,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.2
+  },
+  "GA/pmos_cascode_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.8031,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.3
+  },
+  "GA/gain_boosted_cascode/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.4
+  },
+  "GA/gain_boosted_cascode/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 49.1
+  },
+  "GA/gain_boosted_cascode/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.326,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.5
+  },
+  "GA/gain_boosted_cascode/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 54.1
+  },
+  "GA/gain_boosted_cascode/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.5602,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.7
+  },
+  "GA/gain_boosted_cascode/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.5
+  },
+  "GA/gain_boosted_cascode/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.0
+  },
+  "GA/gain_boosted_cascode/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.2
+  },
+  "GA/gain_boosted_cascode/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.9
+  },
+  "GA/gain_boosted_cascode/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.8346,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.3
+  },
+  "GA/gain_boosted_cascode/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.1
+  },
+  "GA/gain_boosted_cascode/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 43.1
+  },
+  "GA/gain_boosted_cascode/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 40.8
+  },
+  "GA/gain_boosted_cascode/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.3
+  },
+  "GA/gain_boosted_cascode/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.2608,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.3
+  },
+  "BO/active_load_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.5027,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.6
+  },
+  "BO/active_load_cs_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.3916,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.6
+  },
+  "BO/active_load_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.2295,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.7
+  },
+  "BO/active_load_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2124,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.2
+  },
+  "BO/active_load_cs_amp/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.5116,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.8
+  },
+  "BO/active_load_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.4988,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.0
+  },
+  "BO/active_load_cs_amp/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.364,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.9
+  },
+  "BO/active_load_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.9953,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.5
+  },
+  "BO/active_load_cs_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5603,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.7
+  },
+  "BO/active_load_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.5146,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.8
+  },
+  "BO/active_load_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.3322,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.0
+  },
+  "BO/active_load_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1755,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/active_load_cs_amp/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.6284,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.7
+  },
+  "BO/active_load_cs_amp/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.6197,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/active_load_cs_amp/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.6414,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.7
+  },
+  "BO/source_degen_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2349,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.9
+  },
+  "BO/source_degen_cs_amp/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.7108,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.7
+  },
+  "BO/source_degen_cs_amp/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.3447,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.6
+  },
+  "BO/source_degen_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.4739,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.2
+  },
+  "BO/source_degen_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.2904,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.7
+  },
+  "BO/source_degen_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2929,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.4
+  },
+  "BO/source_degen_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.0583,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.1
+  },
+  "BO/source_degen_cs_amp/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5745,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.2
+  },
+  "BO/source_degen_cs_amp/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5275,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.2
+  },
+  "BO/source_degen_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.9272,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 19.9
+  },
+  "BO/source_degen_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.0042,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.4
+  },
+  "BO/source_degen_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.0161,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.4
+  },
+  "BO/source_degen_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.3962,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.0
+  },
+  "BO/source_degen_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.0668,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.6
+  },
+  "BO/source_degen_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1672,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.1
+  },
+  "BO/symmetric_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.598,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.6
+  },
+  "BO/symmetric_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.5963,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.6
+  },
+  "BO/symmetric_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.6077,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.4
+  },
+  "BO/symmetric_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.4623,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.3
+  },
+  "BO/symmetric_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.6442,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.3
+  },
+  "BO/symmetric_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.5888,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 27.4
+  },
+  "BO/symmetric_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.568,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "BO/symmetric_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.6328,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.2
+  },
+  "BO/symmetric_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.5168,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.3
+  },
+  "BO/symmetric_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.6197,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.4
+  },
+  "BO/symmetric_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.5636,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.6
+  },
+  "BO/symmetric_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.5626,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "BO/symmetric_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.6063,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.5
+  },
+  "BO/symmetric_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.4545,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.8
+  },
+  "BO/symmetric_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.509,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 28.2
+  },
+  "BO/pmos_cascode_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.1041,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 20.7
+  },
+  "BO/pmos_cascode_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.6785,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.9
+  },
+  "BO/pmos_cascode_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.4802,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "BO/pmos_cascode_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0341,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 21.6
+  },
+  "BO/pmos_cascode_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.72,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.6
+  },
+  "BO/pmos_cascode_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.8889,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.5
+  },
+  "BO/pmos_cascode_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.0936,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/pmos_cascode_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/pmos_cascode_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.6179,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.8
+  },
+  "BO/pmos_cascode_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.4364,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.4
+  },
+  "BO/pmos_cascode_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "BO/pmos_cascode_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.7646,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.1
+  },
+  "BO/pmos_cascode_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.4627,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.5
+  },
+  "BO/pmos_cascode_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.6535,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.9
+  },
+  "BO/pmos_cascode_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.4475,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.7
+  },
+  "BO/gain_boosted_cascode/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0096,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.5
+  },
+  "BO/gain_boosted_cascode/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.2143,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.3
+  },
+  "BO/gain_boosted_cascode/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.9229,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.2
+  },
+  "BO/gain_boosted_cascode/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1683,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.4
+  },
+  "BO/gain_boosted_cascode/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1785,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.7
+  },
+  "BO/gain_boosted_cascode/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2693,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/gain_boosted_cascode/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.2764,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.5
+  },
+  "BO/gain_boosted_cascode/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.6875,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.8
+  },
+  "BO/gain_boosted_cascode/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.3574,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.2
+  },
+  "BO/gain_boosted_cascode/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.7713,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.8
+  },
+  "BO/gain_boosted_cascode/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.2327,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.0
+  },
+  "BO/gain_boosted_cascode/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9841,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.1
+  },
+  "BO/gain_boosted_cascode/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.056,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 31.2
+  },
+  "BO/gain_boosted_cascode/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.885,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.2
+  },
+  "BO/gain_boosted_cascode/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.168,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 30.1
+  },
+  "SRA/pmos_input_two_stage_ota/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.5148,
+    "sims": 23,
+    "llm_calls": 10,
+    "time_s": 100.9
+  },
+  "SRA/pmos_input_two_stage_ota/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.4656,
+    "sims": 23,
+    "llm_calls": 10,
+    "time_s": 78.9
+  },
+  "SRA/pmos_input_two_stage_ota/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.4832,
+    "sims": 25,
+    "llm_calls": 12,
+    "time_s": 92.8
+  },
+  "SRA/pmos_input_two_stage_ota/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.5954,
+    "sims": 20,
+    "llm_calls": 7,
+    "time_s": 142.0
+  },
+  "SRA/pmos_input_two_stage_ota/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.643,
+    "sims": 17,
+    "llm_calls": 4,
+    "time_s": 58.8
+  },
+  "SRA/pmos_input_two_stage_ota/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.5062,
+    "sims": 26,
+    "llm_calls": 13,
+    "time_s": 89.0
+  },
+  "SRA/pmos_input_two_stage_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.496,
+    "sims": 14,
+    "llm_calls": 9,
+    "time_s": 87.0
+  },
+  "SRA/pmos_input_two_stage_ota/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.5296,
+    "sims": 20,
+    "llm_calls": 7,
+    "time_s": 82.2
+  },
+  "SRA/pmos_input_two_stage_ota/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.5409,
+    "sims": 22,
+    "llm_calls": 9,
+    "time_s": 79.2
+  },
+  "SRA/pmos_input_two_stage_ota/run9": {
+    "done": true,
+    "met": true,
+    "score": 1.5254,
+    "sims": 22,
+    "llm_calls": 9,
+    "time_s": 79.3
+  },
+  "SRA/pmos_input_two_stage_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.6611,
+    "sims": 20,
+    "llm_calls": 7,
+    "time_s": 78.8
+  },
+  "SRA/pmos_input_two_stage_ota/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.5164,
+    "sims": 22,
+    "llm_calls": 9,
+    "time_s": 74.0
+  },
+  "SRA/pmos_input_two_stage_ota/run12": {
+    "done": true,
+    "met": true,
+    "score": 1.4801,
+    "sims": 21,
+    "llm_calls": 8,
+    "time_s": 90.2
+  },
+  "SRA/pmos_input_two_stage_ota/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.553,
+    "sims": 18,
+    "llm_calls": 5,
+    "time_s": 48.1
+  },
+  "SRA/pmos_input_two_stage_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.4684,
+    "sims": 19,
+    "llm_calls": 6,
+    "time_s": 59.5
+  },
+  "SRA/folded_cascode_pmos_input/run0": {
+    "done": true,
+    "met": true,
+    "score": 1.4965,
+    "sims": 14,
+    "llm_calls": 5,
+    "time_s": 62.3
+  },
+  "SRA/folded_cascode_pmos_input/run1": {
+    "done": true,
+    "met": true,
+    "score": 1.4881,
+    "sims": 12,
+    "llm_calls": 3,
+    "time_s": 58.9
+  },
+  "SRA/folded_cascode_pmos_input/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.499,
+    "sims": 13,
+    "llm_calls": 4,
+    "time_s": 60.6
+  },
+  "SRA/folded_cascode_pmos_input/run3": {
+    "done": true,
+    "met": true,
+    "score": 1.4881,
+    "sims": 10,
+    "llm_calls": 1,
+    "time_s": 60.1
+  },
+  "SRA/folded_cascode_pmos_input/run4": {
+    "done": true,
+    "met": true,
+    "score": 1.4941,
+    "sims": 12,
+    "llm_calls": 4,
+    "time_s": 118.0
+  },
+  "SRA/folded_cascode_pmos_input/run5": {
+    "done": true,
+    "met": true,
+    "score": 1.4948,
+    "sims": 12,
+    "llm_calls": 4,
+    "time_s": 93.0
+  },
+  "SRA/folded_cascode_pmos_input/run6": {
+    "done": true,
+    "met": true,
+    "score": 1.4979,
+    "sims": 12,
+    "llm_calls": 3,
+    "time_s": 72.6
+  },
+  "SRA/folded_cascode_pmos_input/run7": {
+    "done": true,
+    "met": true,
+    "score": 1.4924,
+    "sims": 15,
+    "llm_calls": 6,
+    "time_s": 69.2
+  },
+  "SRA/folded_cascode_pmos_input/run8": {
+    "done": true,
+    "met": true,
+    "score": 1.4941,
+    "sims": 13,
+    "llm_calls": 5,
+    "time_s": 59.3
+  },
+  "SRA/folded_cascode_pmos_input/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.3669,
+    "sims": 50,
+    "llm_calls": 3,
+    "time_s": 80.1
+  },
+  "SRA/folded_cascode_pmos_input/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.2961,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 129.3
+  },
+  "SRA/folded_cascode_pmos_input/run11": {
+    "done": true,
+    "met": true,
+    "score": 1.5015,
+    "sims": 13,
+    "llm_calls": 4,
+    "time_s": 72.8
+  },
+  "SRA/folded_cascode_pmos_input/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.363,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 136.7
+  },
+  "SRA/folded_cascode_pmos_input/run13": {
+    "done": true,
+    "met": true,
+    "score": 1.4948,
+    "sims": 11,
+    "llm_calls": 3,
+    "time_s": 61.7
+  },
+  "SRA/folded_cascode_pmos_input/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.4941,
+    "sims": 13,
+    "llm_calls": 5,
+    "time_s": 69.6
+  },
+  "GA/pmos_input_two_stage_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2923,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 72.2
+  },
+  "GA/pmos_input_two_stage_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.2443,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 90.3
+  },
+  "GA/pmos_input_two_stage_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.8393,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 76.2
+  },
+  "GA/pmos_input_two_stage_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0585,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 58.9
+  },
+  "GA/pmos_input_two_stage_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.7214,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 68.4
+  },
+  "GA/pmos_input_two_stage_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.5347,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 52.4
+  },
+  "GA/pmos_input_two_stage_ota/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.0475,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 55.6
+  },
+  "GA/pmos_input_two_stage_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2732,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 79.7
+  },
+  "GA/pmos_input_two_stage_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.0275,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 65.9
+  },
+  "GA/pmos_input_two_stage_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.3589,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.8
+  },
+  "GA/pmos_input_two_stage_ota/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.1628,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.4
+  },
+  "GA/pmos_input_two_stage_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.1391,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 64.3
+  },
+  "GA/pmos_input_two_stage_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.9095,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 69.5
+  },
+  "GA/pmos_input_two_stage_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.981,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 71.4
+  },
+  "GA/pmos_input_two_stage_ota/run14": {
+    "done": true,
+    "met": true,
+    "score": 1.6931,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 88.9
+  },
+  "GA/folded_cascode_pmos_input/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 29.9
+  },
+  "GA/folded_cascode_pmos_input/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.0272,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 45.7
+  },
+  "GA/folded_cascode_pmos_input/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.0328,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.9
+  },
+  "GA/folded_cascode_pmos_input/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.0314,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 48.1
+  },
+  "GA/folded_cascode_pmos_input/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.0262,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.6
+  },
+  "GA/folded_cascode_pmos_input/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.0304,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 50.5
+  },
+  "GA/folded_cascode_pmos_input/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.0376,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.6
+  },
+  "GA/folded_cascode_pmos_input/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.0376,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.1
+  },
+  "GA/folded_cascode_pmos_input/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.0368,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 58.8
+  },
+  "GA/folded_cascode_pmos_input/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.0257,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 44.9
+  },
+  "GA/folded_cascode_pmos_input/run10": {
+    "done": true,
+    "met": false,
+    "score": 0.0376,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 57.7
+  },
+  "GA/folded_cascode_pmos_input/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.0356,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 60.2
+  },
+  "GA/folded_cascode_pmos_input/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.0356,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 61.5
+  },
+  "GA/folded_cascode_pmos_input/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.0323,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 47.8
+  },
+  "GA/folded_cascode_pmos_input/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.0315,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 38.4
+  },
+  "BO/pmos_input_two_stage_ota/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.2996,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 45.0
+  },
+  "BO/pmos_input_two_stage_ota/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.5709,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.2
+  },
+  "BO/pmos_input_two_stage_ota/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.5623,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.9
+  },
+  "BO/pmos_input_two_stage_ota/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.2713,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 39.0
+  },
+  "BO/pmos_input_two_stage_ota/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.5367,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.9
+  },
+  "BO/pmos_input_two_stage_ota/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.1078,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.0
+  },
+  "BO/pmos_input_two_stage_ota/run6": {
+    "done": true,
+    "met": true,
+    "score": 2.0,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 56.2
+  },
+  "BO/pmos_input_two_stage_ota/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.7621,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 67.3
+  },
+  "BO/pmos_input_two_stage_ota/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.4446,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.3
+  },
+  "BO/pmos_input_two_stage_ota/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.1701,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 37.1
+  },
+  "BO/pmos_input_two_stage_ota/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.8293,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 67.2
+  },
+  "BO/pmos_input_two_stage_ota/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.3405,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 97.8
+  },
+  "BO/pmos_input_two_stage_ota/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.2481,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 36.1
+  },
+  "BO/pmos_input_two_stage_ota/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.5299,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.6
+  },
+  "BO/pmos_input_two_stage_ota/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.0906,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 53.3
+  },
+  "BO/folded_cascode_pmos_input/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.8511,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.6
+  },
+  "BO/folded_cascode_pmos_input/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.6036,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.2
+  },
+  "BO/folded_cascode_pmos_input/run2": {
+    "done": true,
+    "met": true,
+    "score": 1.5154,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.3
+  },
+  "BO/folded_cascode_pmos_input/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1531,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/folded_cascode_pmos_input/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.4945,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.6
+  },
+  "BO/folded_cascode_pmos_input/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0121,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/folded_cascode_pmos_input/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.5212,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.5
+  },
+  "BO/folded_cascode_pmos_input/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.4851,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.9
+  },
+  "BO/folded_cascode_pmos_input/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.6683,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/folded_cascode_pmos_input/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.3248,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.1
+  },
+  "BO/folded_cascode_pmos_input/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.0922,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.8
+  },
+  "BO/folded_cascode_pmos_input/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9996,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.6
+  },
+  "BO/folded_cascode_pmos_input/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.9818,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.8
+  },
+  "BO/folded_cascode_pmos_input/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.9403,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 25.4
+  },
+  "BO/folded_cascode_pmos_input/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.7602,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.4
+  },
+  "SRA/regulated_cascode_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 1.0094,
+    "sims": 50,
+    "llm_calls": 9,
+    "time_s": 59.4
+  },
+  "SRA/regulated_cascode_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.0525,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 57.4
+  },
+  "SRA/regulated_cascode_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.1338,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 67.1
+  },
+  "SRA/regulated_cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.1116,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 76.6
+  },
+  "SRA/regulated_cascode_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 1.1175,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 75.5
+  },
+  "SRA/regulated_cascode_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.2889,
+    "sims": 50,
+    "llm_calls": 11,
+    "time_s": 83.5
+  },
+  "SRA/regulated_cascode_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.9973,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 68.4
+  },
+  "SRA/regulated_cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.1089,
+    "sims": 50,
+    "llm_calls": 9,
+    "time_s": 67.1
+  },
+  "SRA/regulated_cascode_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.1881,
+    "sims": 50,
+    "llm_calls": 15,
+    "time_s": 84.3
+  },
+  "SRA/regulated_cascode_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.1719,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 73.4
+  },
+  "SRA/regulated_cascode_cs_amp/run10": {
+    "done": true,
+    "met": true,
+    "score": 1.288,
+    "sims": 2,
+    "llm_calls": 2,
+    "time_s": 32.2
+  },
+  "SRA/regulated_cascode_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.375,
+    "sims": 50,
+    "llm_calls": 12,
+    "time_s": 83.2
+  },
+  "SRA/regulated_cascode_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.0953,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 80.8
+  },
+  "SRA/regulated_cascode_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.1286,
+    "sims": 50,
+    "llm_calls": 8,
+    "time_s": 74.9
+  },
+  "SRA/regulated_cascode_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.1592,
+    "sims": 50,
+    "llm_calls": 10,
+    "time_s": 61.1
+  },
+  "GA/regulated_cascode_cs_amp/run0": {
+    "done": false,
+    "error": "float division by zero",
+    "time_s": 59.25150179862976
+  },
+  "GA/regulated_cascode_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 0.9875,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.8
+  },
+  "GA/regulated_cascode_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.3
+  },
+  "GA/regulated_cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 0.7545,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 34.4
+  },
+  "GA/regulated_cascode_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.5801,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 35.2
+  },
+  "GA/regulated_cascode_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 0.5279,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.2
+  },
+  "GA/regulated_cascode_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 0.9286,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.6
+  },
+  "GA/regulated_cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 0.4736,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.7
+  },
+  "GA/regulated_cascode_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 0.4791,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.8
+  },
+  "GA/regulated_cascode_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 1.06,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.0
+  },
+  "GA/regulated_cascode_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.0957,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.3
+  },
+  "GA/regulated_cascode_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 0.9451,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.9
+  },
+  "GA/regulated_cascode_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.5
+  },
+  "GA/regulated_cascode_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 0.342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 33.0
+  },
+  "GA/regulated_cascode_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 0.9611,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 32.4
+  },
+  "BO/regulated_cascode_cs_amp/run0": {
+    "done": true,
+    "met": false,
+    "score": 0.9182,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 24.5
+  },
+  "BO/regulated_cascode_cs_amp/run1": {
+    "done": true,
+    "met": false,
+    "score": 1.491,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/regulated_cascode_cs_amp/run2": {
+    "done": true,
+    "met": false,
+    "score": 1.2259,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.5
+  },
+  "BO/regulated_cascode_cs_amp/run3": {
+    "done": true,
+    "met": false,
+    "score": 1.0135,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/regulated_cascode_cs_amp/run4": {
+    "done": true,
+    "met": false,
+    "score": 0.9995,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.9
+  },
+  "BO/regulated_cascode_cs_amp/run5": {
+    "done": true,
+    "met": false,
+    "score": 1.0456,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.5
+  },
+  "BO/regulated_cascode_cs_amp/run6": {
+    "done": true,
+    "met": false,
+    "score": 1.3253,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.9
+  },
+  "BO/regulated_cascode_cs_amp/run7": {
+    "done": true,
+    "met": false,
+    "score": 1.2182,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.5
+  },
+  "BO/regulated_cascode_cs_amp/run8": {
+    "done": true,
+    "met": false,
+    "score": 1.5805,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.6
+  },
+  "BO/regulated_cascode_cs_amp/run9": {
+    "done": true,
+    "met": false,
+    "score": 0.904,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.3
+  },
+  "BO/regulated_cascode_cs_amp/run10": {
+    "done": true,
+    "met": false,
+    "score": 1.4342,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.3
+  },
+  "BO/regulated_cascode_cs_amp/run11": {
+    "done": true,
+    "met": false,
+    "score": 1.4316,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 22.8
+  },
+  "BO/regulated_cascode_cs_amp/run12": {
+    "done": true,
+    "met": false,
+    "score": 1.208,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.1
+  },
+  "BO/regulated_cascode_cs_amp/run13": {
+    "done": true,
+    "met": false,
+    "score": 1.2309,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.0
+  },
+  "BO/regulated_cascode_cs_amp/run14": {
+    "done": true,
+    "met": false,
+    "score": 1.5604,
+    "sims": 50,
+    "llm_calls": 0,
+    "time_s": 23.0
+  }
+}
