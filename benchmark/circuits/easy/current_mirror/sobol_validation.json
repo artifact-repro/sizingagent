@@ -1,0 +1,27 @@
+{
+  "circuit": "current_mirror",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "mirror_error_pct": 0.2973898574887615,
+    "Vout_min": 0.18,
+    "Rout_kOhm": 49483730.0
+  },
+  "spec_targets": {
+    "mirror_error_pct": {
+      "target": 5.0,
+      "direction": "minimize"
+    },
+    "Vout_min": {
+      "target": 0.3,
+      "direction": "minimize"
+    },
+    "Rout_kOhm": {
+      "target": 50.0,
+      "direction": "maximize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

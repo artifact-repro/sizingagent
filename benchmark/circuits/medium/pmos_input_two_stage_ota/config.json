@@ -1,0 +1,149 @@
+{
+  "name": "pmos_input_two_stage_ota",
+  "description": "Two-stage Miller-compensated OTA with PMOS-input differential pair (7 transistors + Cc + Rz)",
+  "difficulty": "medium",
+  "transistor_count": 7,
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "description": "Input diff pair PMOS width (X1,X2)",
+      "min": 4.2e-07,
+      "max": 0.0002,
+      "default": 6e-05
+    },
+    {
+      "name": "L1",
+      "description": "Input diff pair PMOS length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "W3",
+      "description": "1st stage NMOS current-mirror load width (X3,X4)",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L3",
+      "description": "1st stage NMOS current-mirror load length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "W5",
+      "description": "PMOS tail current mirror width (X5,Xbias)",
+      "min": 4.2e-07,
+      "max": 0.0002,
+      "default": 4e-05
+    },
+    {
+      "name": "L5",
+      "description": "PMOS tail current mirror length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "W6",
+      "description": "2nd stage NMOS common-source width (X6)",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 3e-05
+    },
+    {
+      "name": "L6",
+      "description": "2nd stage NMOS common-source length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W7",
+      "description": "2nd stage PMOS current-source load width (X7)",
+      "min": 4.2e-07,
+      "max": 0.0002,
+      "default": 8e-05
+    },
+    {
+      "name": "L7",
+      "description": "2nd stage PMOS current-source load length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "Ibias",
+      "description": "Bias current (A)",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 2e-05
+    },
+    {
+      "name": "Cc",
+      "description": "Miller compensation capacitor (F)",
+      "min": 1e-13,
+      "max": 2e-11,
+      "default": 3e-12
+    },
+    {
+      "name": "Rz",
+      "description": "Nulling resistor (Ohm)",
+      "min": 0,
+      "max": 50000,
+      "default": 3000
+    }
+  ],
+  "specs": [
+    {
+      "name": "gain_dB",
+      "target": 60.0,
+      "direction": "maximize",
+      "unit": "dB"
+    },
+    {
+      "name": "GBW_MHz",
+      "target": 5.0,
+      "direction": "maximize",
+      "unit": "MHz"
+    },
+    {
+      "name": "phase_margin_deg",
+      "target": 60.0,
+      "direction": "maximize",
+      "unit": "deg"
+    },
+    {
+      "name": "power_uW",
+      "target": 500.0,
+      "direction": "minimize",
+      "unit": "uW"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "gain_db",
+      "spec_name": "gain_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "gbw_mhz",
+      "spec_name": "GBW_MHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "pm_deg",
+      "spec_name": "phase_margin_deg",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ],
+  "power_branches": 3.0
+}

@@ -1,0 +1,116 @@
+{
+  "name": "folded_cascode_ota",
+  "description": "Simplified folded-cascode OTA: NMOS input pair, ideal fold current sources, NMOS cascode, PMOS mirror load. No handcoded analytical rules.",
+  "difficulty": "hard",
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "description": "NMOS input pair width",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 2e-05
+    },
+    {
+      "name": "L1",
+      "description": "NMOS input pair length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W5",
+      "description": "NMOS cascode width",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L5",
+      "description": "NMOS cascode length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W7",
+      "description": "PMOS load width",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L7",
+      "description": "PMOS load length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W9",
+      "description": "NMOS tail width",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 2e-05
+    },
+    {
+      "name": "L9",
+      "description": "NMOS tail length",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "Ibias",
+      "description": "Bias current",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 3e-05
+    }
+  ],
+  "specs": [
+    {
+      "name": "gain_dB",
+      "target": 45.0,
+      "direction": "maximize"
+    },
+    {
+      "name": "GBW_MHz",
+      "target": 15,
+      "direction": "maximize"
+    },
+    {
+      "name": "phase_margin_deg",
+      "target": 60,
+      "direction": "maximize"
+    },
+    {
+      "name": "power_uW",
+      "target": 500,
+      "direction": "minimize"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "gain_db",
+      "spec_name": "gain_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "gbw_mhz",
+      "spec_name": "GBW_MHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "pm_deg",
+      "spec_name": "phase_margin_deg",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ],
+  "power_branches": 4.0
+}

@@ -1,0 +1,35 @@
+{
+  "name": "gain_boosted_cascode",
+  "description": "Gain-boosted (regulated) cascode amplifier. An auxiliary diff-pair amplifier senses the cascode source and regulates the cascode gate, boosting output impedance by the auxiliary gain. Yields very high intrinsic gain at the cost of coordinated biasing of 11 parameters across two coupled amplifiers.",
+  "difficulty": "hard",
+  "transistor_count": 8,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Input NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L1", "description": "Input NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W2", "description": "Cascode NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L2", "description": "Cascode NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W_load", "description": "Main-path PMOS load width", "min": 0.42e-6, "max": 200e-6, "default": 40e-6},
+    {"name": "L_load", "description": "Main-path PMOS load length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "W_aux", "description": "Aux diff-pair NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L_aux", "description": "Aux diff-pair NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W_aux_load", "description": "Aux PMOS load (mirror) width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L_aux_load", "description": "Aux PMOS load (mirror) length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "W_aux_tail", "description": "Aux tail NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L_aux_tail", "description": "Aux tail NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "Vbias_in", "description": "Main-path input gate bias (V)", "min": 0.4, "max": 1.2, "default": 0.7},
+    {"name": "Vref", "description": "Aux amp reference voltage (V)", "min": 0.2, "max": 1.0, "default": 0.4},
+    {"name": "Vbp", "description": "Main PMOS load gate bias (V)", "min": 0.5, "max": 1.5, "default": 1.0},
+    {"name": "Vcasc_fix", "description": "Aux tail gate bias (V)", "min": 0.5, "max": 1.2, "default": 0.8}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 50.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 0.1, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

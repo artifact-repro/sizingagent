@@ -1,0 +1,27 @@
+{
+  "circuit": "cascode_current_mirror",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "mirror_error_pct": 0.9949269,
+    "Rout_kOhm": 50548300.0,
+    "Vout_min": 0.4
+  },
+  "spec_targets": {
+    "mirror_error_pct": {
+      "target": 2.0,
+      "direction": "minimize"
+    },
+    "Rout_kOhm": {
+      "target": 500,
+      "direction": "maximize"
+    },
+    "Vout_min": {
+      "target": 0.4,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

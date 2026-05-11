@@ -1,0 +1,30 @@
+{
+  "name": "symmetric_ota",
+  "description": "Symmetric (current-mirror) OTA: NMOS differential pair + dual PMOS current mirrors + NMOS output mirror. Produces high output swing and is a common textbook alternative to the 5-transistor OTA.",
+  "difficulty": "medium",
+  "transistor_count": 8,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Input NMOS diff pair width (M1,M2)", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L1", "description": "Input NMOS diff pair length", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W3", "description": "PMOS mirror width (M3-M6)", "min": 0.42e-6, "max": 200e-6, "default": 30e-6},
+    {"name": "L3", "description": "PMOS mirror length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "W5", "description": "Output NMOS mirror width (M7,M8)", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L5", "description": "Output NMOS mirror length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "W_tail", "description": "Tail NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L_tail", "description": "Tail NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "Vbias_tail", "description": "Tail gate DC bias (V)", "min": 0.5, "max": 1.2, "default": 0.8}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 45.0, "direction": "maximize", "unit": "dB"},
+    {"name": "GBW_MHz", "target": 30.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "phase_margin_deg", "target": 60.0, "direction": "maximize", "unit": "deg"},
+    {"name": "power_uW", "target": 400.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "gbw_mhz", "spec_name": "GBW_MHz", "scale": 1.0},
+    {"ngspice_var": "pm_deg", "spec_name": "phase_margin_deg", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

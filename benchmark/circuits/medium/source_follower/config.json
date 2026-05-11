@@ -1,0 +1,24 @@
+{
+  "name": "source_follower",
+  "description": "NMOS source follower (common drain buffer)",
+  "difficulty": "medium",
+  "vdd": 1.8,
+  "power_branches": 1,
+  "parameters": [
+    {"name": "W1",    "min": 1e-6,  "max": 100e-6, "default": 20e-6},
+    {"name": "L1",    "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W2",    "min": 1e-6,  "max": 100e-6, "default": 10e-6},
+    {"name": "L2",    "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "Ibias", "min": 10e-6, "max": 500e-6, "default": 100e-6}
+  ],
+  "specs": [
+    {"name": "gain_db",  "target": -4.0, "direction": "maximize"},
+    {"name": "bw_mhz",   "target": 50.0, "direction": "maximize"},
+    {"name": "power_uw", "target": 500.0, "direction": "minimize"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db",  "spec_name": "gain_db",  "scale": 1.0},
+    {"ngspice_var": "bw_mhz",  "spec_name": "bw_mhz",   "scale": 1.0},
+    {"ngspice_var": "power_uw","spec_name": "power_uw",  "scale": 1.0}
+  ]
+}

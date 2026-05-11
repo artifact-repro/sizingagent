@@ -1,0 +1,32 @@
+{
+  "circuit": "folded_cascode_pmos_input",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 48.50249,
+    "GBW_MHz": 40.73803,
+    "phase_margin_deg": 178.9742,
+    "power_uW": 14.226001010835171
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 45.0,
+      "direction": "maximize"
+    },
+    "GBW_MHz": {
+      "target": 10.0,
+      "direction": "maximize"
+    },
+    "phase_margin_deg": {
+      "target": 60,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 1,
+  "all_met_fraction": 0.00390625
+}

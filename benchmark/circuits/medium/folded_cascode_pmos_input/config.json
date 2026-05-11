@@ -1,0 +1,30 @@
+{
+  "name": "folded_cascode_pmos_input",
+  "description": "Folded-cascode OTA with PMOS input pair, ideal fold current sources, PMOS cascode, NMOS mirror load. Lower-noise input variant.",
+  "difficulty": "medium",
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "PMOS input pair width", "min": 4.2e-07, "max": 0.0002, "default": 4e-05},
+    {"name": "L1", "description": "PMOS input pair length", "min": 1.5e-07, "max": 1e-05, "default": 1e-06},
+    {"name": "W5", "description": "PMOS cascode width", "min": 4.2e-07, "max": 0.0001, "default": 2e-05},
+    {"name": "L5", "description": "PMOS cascode length", "min": 1.5e-07, "max": 1e-05, "default": 1e-06},
+    {"name": "W7", "description": "NMOS load width", "min": 4.2e-07, "max": 0.0001, "default": 1e-05},
+    {"name": "L7", "description": "NMOS load length", "min": 1.5e-07, "max": 1e-05, "default": 1e-06},
+    {"name": "W9", "description": "PMOS tail width", "min": 4.2e-07, "max": 0.0002, "default": 4e-05},
+    {"name": "L9", "description": "PMOS tail length", "min": 1.5e-07, "max": 1e-05, "default": 2e-06},
+    {"name": "Ibias", "description": "Bias current (A)", "min": 1e-06, "max": 0.0005, "default": 2e-05}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 45.0, "direction": "maximize"},
+    {"name": "GBW_MHz", "target": 10.0, "direction": "maximize"},
+    {"name": "phase_margin_deg", "target": 60, "direction": "maximize"},
+    {"name": "power_uW", "target": 500, "direction": "minimize"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "gbw_mhz", "spec_name": "GBW_MHz", "scale": 1.0},
+    {"ngspice_var": "pm_deg", "spec_name": "phase_margin_deg", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ],
+  "power_branches": 4.0
+}

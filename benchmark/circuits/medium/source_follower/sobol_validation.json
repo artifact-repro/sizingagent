@@ -1,0 +1,27 @@
+{
+  "circuit": "source_follower",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_db": -1.67339,
+    "bw_mhz": 234.4229,
+    "power_uw": 20.90621
+  },
+  "spec_targets": {
+    "gain_db": {
+      "target": -4.0,
+      "direction": "maximize"
+    },
+    "bw_mhz": {
+      "target": 50.0,
+      "direction": "maximize"
+    },
+    "power_uw": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 23,
+  "all_met_fraction": 0.08984375
+}

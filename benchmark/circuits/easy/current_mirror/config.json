@@ -1,0 +1,24 @@
+{
+  "name": "current_mirror",
+  "description": "Simple NMOS current mirror (2 transistors) with accuracy and compliance specs",
+  "difficulty": "easy",
+  "transistor_count": 2,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Reference NMOS width (diode-connected)", "min": 0.42e-6, "max": 100e-6, "default": 5e-6},
+    {"name": "L1", "description": "Reference NMOS length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W2", "description": "Mirror NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 5e-6},
+    {"name": "L2", "description": "Mirror NMOS length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "Iref", "description": "Reference current (A)", "min": 1e-6, "max": 500e-6, "default": 50e-6}
+  ],
+  "specs": [
+    {"name": "mirror_error_pct", "target": 5.0, "direction": "minimize", "unit": "%"},
+    {"name": "Vout_min", "target": 0.3, "direction": "minimize", "unit": "V"},
+    {"name": "Rout_kOhm", "target": 50.0, "direction": "maximize", "unit": "kOhm"}
+  ],
+  "measurements": [
+    {"ngspice_var": "mirror_error_pct", "spec_name": "mirror_error_pct", "scale": 1.0},
+    {"ngspice_var": "vout_min", "spec_name": "Vout_min", "scale": 1.0},
+    {"ngspice_var": "rout_kohm", "spec_name": "Rout_kOhm", "scale": 1.0}
+  ]
+}

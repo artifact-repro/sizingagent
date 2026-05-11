@@ -1,0 +1,68 @@
+{
+  "name": "differential_pair",
+  "description": "NMOS differential pair with resistive loads. Basic building block for amplifiers.",
+  "difficulty": "easy",
+  "topology": "differential_pair",
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 5e-06
+    },
+    {
+      "name": "L1",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "R_load",
+      "min": 100,
+      "max": 100000,
+      "default": 10000
+    },
+    {
+      "name": "Ibias",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 0.0001
+    }
+  ],
+  "specs": [
+    {
+      "name": "gain_dB",
+      "target": 12.0,
+      "direction": "maximize"
+    },
+    {
+      "name": "BW_MHz",
+      "target": 50,
+      "direction": "maximize"
+    },
+    {
+      "name": "power_uW",
+      "target": 500,
+      "direction": "minimize"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "gain_db",
+      "spec_name": "gain_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "bw_mhz",
+      "spec_name": "BW_MHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ],
+  "power_branches": 1.0
+}

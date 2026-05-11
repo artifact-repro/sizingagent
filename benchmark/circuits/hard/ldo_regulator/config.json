@@ -1,0 +1,31 @@
+{
+  "name": "ldo_regulator",
+  "description": "Simple LDO voltage regulator with error amplifier + PMOS pass transistor",
+  "difficulty": "hard",
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L1", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W3", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L3", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W5", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L5", "min": 0.15e-6, "max": 10e-6, "default": 2e-6},
+    {"name": "Wpass", "min": 1e-6, "max": 500e-6, "default": 100e-6},
+    {"name": "Lpass", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "R1", "min": 1000, "max": 100000, "default": 10000},
+    {"name": "R2", "min": 1000, "max": 100000, "default": 20000},
+    {"name": "Ibias", "min": 1e-6, "max": 100e-6, "default": 20e-6}
+  ],
+  "specs": [
+    {"name": "accuracy_pct", "target": 5.0, "direction": "minimize"},
+    {"name": "dropout_mv", "target": 300.0, "direction": "minimize"},
+    {"name": "psrr_dB", "target": 30.0, "direction": "maximize"},
+    {"name": "power_uW", "target": 100.0, "direction": "minimize"}
+  ],
+  "measurements": [
+    {"ngspice_var": "accuracy_pct", "spec_name": "accuracy_pct", "scale": 1.0},
+    {"ngspice_var": "dropout_mv", "spec_name": "dropout_mv", "scale": 1.0},
+    {"ngspice_var": "psrr_db_abs", "spec_name": "psrr_dB", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

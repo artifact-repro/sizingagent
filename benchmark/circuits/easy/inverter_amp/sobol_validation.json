@@ -1,0 +1,27 @@
+{
+  "circuit": "inverter_amp",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 32.81493,
+    "BW_MHz": 616.595,
+    "power_uW": 0.0006834621
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 15.0,
+      "direction": "maximize"
+    },
+    "BW_MHz": {
+      "target": 20.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 1,
+  "all_met_fraction": 0.00390625
+}

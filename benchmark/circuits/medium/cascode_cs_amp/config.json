@@ -1,0 +1,26 @@
+{
+  "name": "cascode_cs_amp",
+  "description": "Cascode common-source amplifier (2 stacked NMOS + resistor load). Higher gain than plain CS due to cascode output impedance.",
+  "difficulty": "medium",
+  "transistor_count": 2,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Input NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L1", "description": "Input NMOS length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W2", "description": "Cascode NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L2", "description": "Cascode NMOS length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "R_load", "description": "Load resistance (Ohm)", "min": 100, "max": 200000, "default": 20000},
+    {"name": "Vbias_in", "description": "Input transistor gate DC bias (V)", "min": 0.4, "max": 1.2, "default": 0.7},
+    {"name": "Vcasc", "description": "Cascode transistor gate DC bias (V)", "min": 0.7, "max": 1.8, "default": 1.2}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 20.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 20.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

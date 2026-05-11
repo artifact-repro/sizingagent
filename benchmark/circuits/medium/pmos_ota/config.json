@@ -1,0 +1,103 @@
+{
+  "name": "pmos_ota",
+  "description": "5-transistor OTA with PMOS input pair and NMOS current mirror load. Complementary to the NMOS-input version.",
+  "difficulty": "medium",
+  "topology": "pmos_input_ota",
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05,
+      "description": "PMOS input pair width"
+    },
+    {
+      "name": "L1",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06,
+      "description": "PMOS input pair length"
+    },
+    {
+      "name": "W3",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 5e-06,
+      "description": "NMOS load width"
+    },
+    {
+      "name": "L3",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06,
+      "description": "NMOS load length"
+    },
+    {
+      "name": "W5",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05,
+      "description": "PMOS tail current source width"
+    },
+    {
+      "name": "L5",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06,
+      "description": "PMOS tail current source length"
+    },
+    {
+      "name": "Ibias",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 5e-05,
+      "description": "Bias current"
+    }
+  ],
+  "specs": [
+    {
+      "name": "gain_dB",
+      "target": 35,
+      "direction": "maximize"
+    },
+    {
+      "name": "GBW_MHz",
+      "target": 25,
+      "direction": "maximize"
+    },
+    {
+      "name": "phase_margin_deg",
+      "target": 60,
+      "direction": "maximize"
+    },
+    {
+      "name": "power_uW",
+      "target": 500,
+      "direction": "minimize"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "gain_db",
+      "spec_name": "gain_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "gbw_mhz",
+      "spec_name": "GBW_MHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "pm_deg",
+      "spec_name": "phase_margin_deg",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ],
+  "power_branches": 2.0
+}

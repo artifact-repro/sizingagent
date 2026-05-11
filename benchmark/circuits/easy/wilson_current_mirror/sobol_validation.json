@@ -1,0 +1,27 @@
+{
+  "circuit": "wilson_current_mirror",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "mirror_error_pct": 0.007737535,
+    "rout_kohm": 26014.2,
+    "vout_min": 0.3
+  },
+  "spec_targets": {
+    "mirror_error_pct": {
+      "target": 5.0,
+      "direction": "minimize"
+    },
+    "rout_kohm": {
+      "target": 200.0,
+      "direction": "maximize"
+    },
+    "vout_min": {
+      "target": 0.4,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 97,
+  "all_met_fraction": 0.37890625
+}

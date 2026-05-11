@@ -1,0 +1,27 @@
+{
+  "circuit": "common_gate_amp",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 26.52028,
+    "BW_MHz": 7244.36,
+    "power_uW": 0.37571412739727533
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 12.0,
+      "direction": "maximize"
+    },
+    "BW_MHz": {
+      "target": 50.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 1,
+  "all_met_fraction": 0.00390625
+}

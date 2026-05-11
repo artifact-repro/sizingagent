@@ -1,0 +1,37 @@
+{
+  "name": "three_stage_ota",
+  "description": "Three-stage nested Miller compensated OTA (NMCNR)",
+  "difficulty": "hard",
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L1", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W3", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L3", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W5", "min": 0.42e-6, "max": 200e-6, "default": 20e-6},
+    {"name": "L5", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W7", "min": 0.42e-6, "max": 200e-6, "default": 50e-6},
+    {"name": "L7", "min": 0.15e-6, "max": 5e-6, "default": 0.5e-6},
+    {"name": "W8", "min": 0.42e-6, "max": 200e-6, "default": 20e-6},
+    {"name": "L8", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W9", "min": 0.42e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L9", "min": 0.15e-6, "max": 10e-6, "default": 2e-6},
+    {"name": "Cc1", "min": 0.1e-12, "max": 20e-12, "default": 3e-12},
+    {"name": "Cc2", "min": 0.1e-12, "max": 20e-12, "default": 1e-12},
+    {"name": "Rz1", "min": 0, "max": 50000, "default": 2000},
+    {"name": "Rz2", "min": 0, "max": 50000, "default": 1000},
+    {"name": "Ibias", "min": 1e-6, "max": 100e-6, "default": 20e-6}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 50.0, "direction": "maximize"},
+    {"name": "GBW_MHz", "target": 3.0, "direction": "maximize"},
+    {"name": "phase_margin_deg", "target": 45.0, "direction": "maximize"},
+    {"name": "power_uW", "target": 300.0, "direction": "minimize"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "gbw_mhz", "spec_name": "GBW_MHz", "scale": 1.0},
+    {"ngspice_var": "pm_deg", "spec_name": "phase_margin_deg", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

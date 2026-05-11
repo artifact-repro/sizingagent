@@ -1,0 +1,107 @@
+{
+  "name": "five_transistor_ota",
+  "description": "Five-transistor OTA (differential pair + active load + tail current source)",
+  "difficulty": "medium",
+  "transistor_count": 5,
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "description": "Input NMOS pair width (M1,M2)",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 5e-06
+    },
+    {
+      "name": "L1",
+      "description": "Input NMOS pair length (M1,M2)",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W3",
+      "description": "PMOS active load width (M3,M4)",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 5e-06
+    },
+    {
+      "name": "L3",
+      "description": "PMOS active load length (M3,M4)",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W5",
+      "description": "Tail NMOS current source width (M5)",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L5",
+      "description": "Tail NMOS current source length (M5)",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "Ibias",
+      "description": "Bias current (A)",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 5e-05
+    }
+  ],
+  "specs": [
+    {
+      "name": "gain_dB",
+      "target": 35.0,
+      "direction": "maximize",
+      "unit": "dB"
+    },
+    {
+      "name": "GBW_MHz",
+      "target": 30.0,
+      "direction": "maximize",
+      "unit": "MHz"
+    },
+    {
+      "name": "phase_margin_deg",
+      "target": 60.0,
+      "direction": "maximize",
+      "unit": "deg"
+    },
+    {
+      "name": "power_uW",
+      "target": 500.0,
+      "direction": "minimize",
+      "unit": "uW"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "gain_db",
+      "spec_name": "gain_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "gbw_mhz",
+      "spec_name": "GBW_MHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "pm_deg",
+      "spec_name": "phase_margin_deg",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ],
+  "power_branches": 2.0
+}

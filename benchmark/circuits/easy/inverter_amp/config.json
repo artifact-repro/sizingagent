@@ -1,0 +1,24 @@
+{
+  "name": "inverter_amp",
+  "description": "CMOS inverter-based amplifier (PMOS + NMOS, both biased in saturation). Gain ~ gm_total * ro_combined.",
+  "difficulty": "easy",
+  "transistor_count": 2,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "Wn", "description": "NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 5e-6},
+    {"name": "Ln", "description": "NMOS length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "Wp", "description": "PMOS width (typically 3-10x Wn due to PMOS Vth and mobility in SKY130)", "min": 0.42e-6, "max": 500e-6, "default": 25e-6},
+    {"name": "Lp", "description": "PMOS length", "min": 0.15e-6, "max": 5e-6, "default": 1e-6},
+    {"name": "Vbias", "description": "Input DC bias (sets trip point; typically 0.6-0.8V in SKY130)", "min": 0.5, "max": 1.1, "default": 0.7}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 15.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 20.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

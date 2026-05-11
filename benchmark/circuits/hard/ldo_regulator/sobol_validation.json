@@ -1,0 +1,32 @@
+{
+  "circuit": "ldo_regulator",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "accuracy_pct": 9.271569e-07,
+    "dropout_mv": 200.0,
+    "psrr_dB": 160.6569,
+    "power_uW": 4.648388
+  },
+  "spec_targets": {
+    "accuracy_pct": {
+      "target": 5.0,
+      "direction": "minimize"
+    },
+    "dropout_mv": {
+      "target": 300.0,
+      "direction": "minimize"
+    },
+    "psrr_dB": {
+      "target": 30.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 100.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 51,
+  "all_met_fraction": 0.19921875
+}

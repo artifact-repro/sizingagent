@@ -1,0 +1,27 @@
+{
+  "circuit": "active_load_cs_amp",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 35.41871,
+    "BW_MHz": 5888.437,
+    "power_uW": 3.267149e-06
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 25.0,
+      "direction": "maximize"
+    },
+    "BW_MHz": {
+      "target": 1.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

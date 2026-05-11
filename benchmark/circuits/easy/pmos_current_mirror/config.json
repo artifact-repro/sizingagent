@@ -1,0 +1,24 @@
+{
+  "name": "pmos_current_mirror",
+  "description": "Simple PMOS current mirror (2 PMOS transistors, sources current from VDD). Complementary topology to NMOS mirror.",
+  "difficulty": "easy",
+  "transistor_count": 2,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Reference PMOS width (diode-connected)", "min": 0.42e-6, "max": 200e-6, "default": 20e-6},
+    {"name": "L1", "description": "Reference PMOS length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W2", "description": "Mirror PMOS width", "min": 0.42e-6, "max": 200e-6, "default": 20e-6},
+    {"name": "L2", "description": "Mirror PMOS length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "Iref", "description": "Reference current (A)", "min": 1e-6, "max": 500e-6, "default": 50e-6}
+  ],
+  "specs": [
+    {"name": "mirror_error_pct", "target": 5.0, "direction": "minimize", "unit": "%"},
+    {"name": "Vout_max", "target": 1.4, "direction": "maximize", "unit": "V"},
+    {"name": "Rout_kOhm", "target": 50.0, "direction": "maximize", "unit": "kOhm"}
+  ],
+  "measurements": [
+    {"ngspice_var": "mirror_error_pct", "spec_name": "mirror_error_pct", "scale": 1.0},
+    {"ngspice_var": "vout_max", "spec_name": "Vout_max", "scale": 1.0},
+    {"ngspice_var": "rout_kohm", "spec_name": "Rout_kOhm", "scale": 1.0}
+  ]
+}

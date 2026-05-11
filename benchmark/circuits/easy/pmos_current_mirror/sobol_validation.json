@@ -1,0 +1,27 @@
+{
+  "circuit": "pmos_current_mirror",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "mirror_error_pct": 0.15516020379505938,
+    "Vout_max": 1.69,
+    "Rout_kOhm": 53567430.0
+  },
+  "spec_targets": {
+    "mirror_error_pct": {
+      "target": 5.0,
+      "direction": "minimize"
+    },
+    "Vout_max": {
+      "target": 1.4,
+      "direction": "maximize"
+    },
+    "Rout_kOhm": {
+      "target": 50.0,
+      "direction": "maximize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

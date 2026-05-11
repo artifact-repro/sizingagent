@@ -1,0 +1,28 @@
+{
+    "name": "cascode_current_mirror",
+    "description": "NMOS cascode current mirror. Higher Rout than simple mirror via cascode device.",
+    "difficulty": "easy",
+    "topology": "cascode_current_mirror",
+    "vdd": 1.8,
+    "parameters": [
+        {"name": "W1", "min": 4.2e-7, "max": 1e-4, "default": 5e-6},
+        {"name": "L1", "min": 1.5e-7, "max": 1e-5, "default": 1e-6},
+        {"name": "W2", "min": 4.2e-7, "max": 1e-4, "default": 5e-6},
+        {"name": "L2", "min": 1.5e-7, "max": 1e-5, "default": 1e-6},
+        {"name": "W3", "min": 4.2e-7, "max": 1e-4, "default": 5e-6},
+        {"name": "L3", "min": 1.5e-7, "max": 1e-5, "default": 1e-6},
+        {"name": "W4", "min": 4.2e-7, "max": 1e-4, "default": 5e-6},
+        {"name": "L4", "min": 1.5e-7, "max": 1e-5, "default": 1e-6},
+        {"name": "Iref", "min": 1e-6, "max": 5e-4, "default": 50e-6}
+    ],
+    "specs": [
+        {"name": "mirror_error_pct", "target": 2.0, "direction": "minimize"},
+        {"name": "Rout_kOhm", "target": 500, "direction": "maximize"},
+        {"name": "Vout_min", "target": 0.4, "direction": "minimize"}
+    ],
+    "measurements": [
+        {"ngspice_var": "mirror_error", "spec_name": "mirror_error_pct", "scale": 1.0},
+        {"ngspice_var": "rout_kohm", "spec_name": "Rout_kOhm", "scale": 1.0},
+        {"ngspice_var": "vout_min", "spec_name": "Vout_min", "scale": 1.0}
+    ]
+}

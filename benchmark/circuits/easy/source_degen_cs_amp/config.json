@@ -1,0 +1,24 @@
+{
+  "name": "source_degen_cs_amp",
+  "description": "Source-degenerated common-source amplifier. Source resistor Rs linearizes the stage and reduces sensitivity to transistor variation at the cost of gain. Gain ~ -R_load/(1/gm + Rs).",
+  "difficulty": "easy",
+  "transistor_count": 1,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "NMOS driver width", "min": 0.42e-6, "max": 100e-6, "default": 30e-6},
+    {"name": "L1", "description": "NMOS driver length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "R_load", "description": "Drain load resistor (Ohm)", "min": 100, "max": 200000, "default": 10000},
+    {"name": "R_source", "description": "Source-degeneration resistor (Ohm)", "min": 10, "max": 50000, "default": 500},
+    {"name": "Vbias", "description": "Gate DC bias (V)", "min": 0.5, "max": 1.5, "default": 0.9}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 10.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 30.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

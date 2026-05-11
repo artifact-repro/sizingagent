@@ -1,0 +1,9 @@
+* Minimal SKY130 model library for analog sizing benchmark
+* Only pm3.fixed files (already contain corner params + subcircuit)
+
+.lib tt
+
+.include "sky130_fd_pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.fixed.spice"
+.include "sky130_fd_pr/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__tt.pm3.fixed.spice"
+
+.endl tt

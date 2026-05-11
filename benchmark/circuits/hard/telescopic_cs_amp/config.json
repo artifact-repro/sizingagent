@@ -1,0 +1,31 @@
+{
+  "name": "telescopic_cs_amp",
+  "description": "Telescopic cascode common-source amp (4 stacked transistors: NMOS input+cascode, PMOS cascode+source). Very high gain ~gm*(gm*ro)^2, limited swing.",
+  "difficulty": "hard",
+  "transistor_count": 4,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "Input NMOS width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L1", "description": "Input NMOS length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W2", "description": "NMOS cascode width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L2", "description": "NMOS cascode length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W3", "description": "PMOS cascode width", "min": 0.42e-6, "max": 200e-6, "default": 40e-6},
+    {"name": "L3", "description": "PMOS cascode length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "W4", "description": "PMOS current source width", "min": 0.42e-6, "max": 200e-6, "default": 40e-6},
+    {"name": "L4", "description": "PMOS current source length", "min": 0.15e-6, "max": 10e-6, "default": 0.5e-6},
+    {"name": "Vbias_in", "description": "Input gate DC bias (V)", "min": 0.5, "max": 1.0, "default": 0.7},
+    {"name": "Vcn", "description": "NMOS cascode gate bias (V)", "min": 0.7, "max": 1.5, "default": 1.1},
+    {"name": "Vcp", "description": "PMOS cascode gate bias (V)", "min": 0.3, "max": 1.2, "default": 0.8},
+    {"name": "Vbp", "description": "PMOS source gate bias (V)", "min": 0.5, "max": 1.5, "default": 1.1}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 35.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 1.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

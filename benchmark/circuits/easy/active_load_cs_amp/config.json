@@ -1,0 +1,25 @@
+{
+  "name": "active_load_cs_amp",
+  "description": "NMOS common-source amplifier with PMOS current-source load. Higher intrinsic gain than resistor- or diode-loaded CS because the load is a small-signal open (gm-less).",
+  "difficulty": "easy",
+  "transistor_count": 2,
+  "vdd": 1.8,
+  "parameters": [
+    {"name": "W1", "description": "NMOS driver width", "min": 0.42e-6, "max": 100e-6, "default": 20e-6},
+    {"name": "L1", "description": "NMOS driver length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "W2", "description": "PMOS current-source width", "min": 0.42e-6, "max": 200e-6, "default": 40e-6},
+    {"name": "L2", "description": "PMOS current-source length", "min": 0.15e-6, "max": 10e-6, "default": 1e-6},
+    {"name": "Vbias", "description": "NMOS gate DC bias (V)", "min": 0.4, "max": 1.0, "default": 0.7},
+    {"name": "Vbp", "description": "PMOS gate DC bias (V) (lower = more Ibias)", "min": 0.5, "max": 1.5, "default": 1.0}
+  ],
+  "specs": [
+    {"name": "gain_dB", "target": 25.0, "direction": "maximize", "unit": "dB"},
+    {"name": "BW_MHz", "target": 1.0, "direction": "maximize", "unit": "MHz"},
+    {"name": "power_uW", "target": 500.0, "direction": "minimize", "unit": "uW"}
+  ],
+  "measurements": [
+    {"ngspice_var": "gain_db", "spec_name": "gain_dB", "scale": 1.0},
+    {"ngspice_var": "bw_mhz", "spec_name": "BW_MHz", "scale": 1.0},
+    {"ngspice_var": "power_uw", "spec_name": "power_uW", "scale": 1.0}
+  ]
+}

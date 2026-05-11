@@ -1,0 +1,27 @@
+{
+  "circuit": "source_degen_cs_amp",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 17.43658,
+    "BW_MHz": 3273.407,
+    "power_uW": 0.0694522
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 10.0,
+      "direction": "maximize"
+    },
+    "BW_MHz": {
+      "target": 30.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

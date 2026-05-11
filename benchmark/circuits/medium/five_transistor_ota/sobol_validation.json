@@ -1,0 +1,32 @@
+{
+  "circuit": "five_transistor_ota",
+  "n_samples": 256,
+  "valid_samples": 256,
+  "errored_samples": 0,
+  "per_spec_pareto_best": {
+    "gain_dB": 47.56906,
+    "GBW_MHz": 74.98942,
+    "phase_margin_deg": 179.9041,
+    "power_uW": 5.914610639959573
+  },
+  "spec_targets": {
+    "gain_dB": {
+      "target": 35.0,
+      "direction": "maximize"
+    },
+    "GBW_MHz": {
+      "target": 30.0,
+      "direction": "maximize"
+    },
+    "phase_margin_deg": {
+      "target": 60.0,
+      "direction": "maximize"
+    },
+    "power_uW": {
+      "target": 500.0,
+      "direction": "minimize"
+    }
+  },
+  "samples_meeting_all_specs": 0,
+  "all_met_fraction": 0.0
+}

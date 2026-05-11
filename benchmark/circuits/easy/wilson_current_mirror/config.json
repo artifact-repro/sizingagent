@@ -1,0 +1,24 @@
+{
+  "name": "wilson_current_mirror",
+  "description": "Wilson current mirror with improved output resistance",
+  "difficulty": "easy",
+  "vdd": 1.8,
+  "power_branches": 2,
+  "parameters": [
+    {"name": "W1",   "min": 1e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L1",   "min": 0.15e-6, "max": 10e-6, "default": 2e-6},
+    {"name": "W2",   "min": 1e-6, "max": 100e-6, "default": 10e-6},
+    {"name": "L2",   "min": 0.15e-6, "max": 10e-6, "default": 2e-6},
+    {"name": "Iref", "min": 5e-6, "max": 200e-6, "default": 50e-6}
+  ],
+  "specs": [
+    {"name": "mirror_error_pct", "target": 5.0,  "direction": "minimize"},
+    {"name": "rout_kohm",        "target": 200.0, "direction": "maximize"},
+    {"name": "vout_min",         "target": 0.4,  "direction": "minimize"}
+  ],
+  "measurements": [
+    {"ngspice_var": "mirror_error_pct", "spec_name": "mirror_error_pct", "scale": 1.0},
+    {"ngspice_var": "rout_kohm",        "spec_name": "rout_kohm",        "scale": 1.0},
+    {"ngspice_var": "vout_min",         "spec_name": "vout_min",          "scale": 1.0}
+  ]
+}
